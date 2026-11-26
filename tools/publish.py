@@ -23,6 +23,15 @@ def run(*a, cwd=None, check=True):
 
 def main(media_dir, batch_json):
     new = json.load(open(batch_json))
+    # Permanent record on main (text only, a few KB): every post ever made stays referenced
+    # in content/archive/ even after its media leaves the site. The caller commits it.
+    arch = os.path.join(ROOT, 'content', 'archive')
+    os.makedirs(arch, exist_ok=True)
+    for batch in sorted({p.get('batch', dt.date.today().isoformat()) for p in new}):
+        path = os.path.join(arch, batch + '.json')
+        old = json.load(open(path)) if os.path.exists(path) else []
+        keep = [p for p in old if p['id'] not in {q['id'] for q in new}]
+        json.dump(keep + [p for p in new if p.get('batch', batch) == batch], open(path, 'w'), ensure_ascii=False, indent=1)
     work = tempfile.mkdtemp(prefix='postit-')
     live = os.path.join(work, 'live')
     got = run('git', 'clone', '--depth', '1', '-b', 'gh-pages', REPO, live, check=False).returncode == 0

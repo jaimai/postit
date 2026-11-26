@@ -13,7 +13,10 @@ Thomas les poste depuis son téléphone via la page https://jaimai.github.io/pos
    - carrousel : `{"dir": "<app>/<AAAA-MM-JJ>-c<n>", "app": ..., "type": "carousel", "slides": [[titre, sous-titre], ...]}`. La 1re slide est le hook, la dernière l'appel à l'action.
 2. `python3 tools/gen.py <dossier_lot>/media <spec.json>` : vidéos 1080×1920 avec bruitages synthétisés (choc sur le hook, whoosh et pop à chaque changement de texte), carrousels 1080×1350. Des aperçus sont écrits dans `/tmp/check_*.png` : les regarder avant de publier.
 3. Écrire `<dossier_lot>/posts.json` : une entrée par post avec `id`, `app`, `batch`, `day` (jour de publication suggéré, AAAA-MM-JJ), `format` (video|carousel|image), `media` (chemins `media/...`), `poster` (vidéos : `media/.../poster.jpg`), `hook`, `caption`, `hashtags` (liste), `sound` (type de musique tendance suggérée, à ajouter par Thomas dans l'app).
-4. `python3 tools/publish.py <dossier_lot> <dossier_lot>/posts.json` : fusionne avec le site en ligne, retire les posts de plus de 21 jours, publie. Il affiche le nombre de posts et le poids des médias.
+4. `python3 tools/publish.py <dossier_lot> <dossier_lot>/posts.json` : fusionne avec le site en ligne, retire les posts de plus de 21 jours, publie. Il affiche le nombre de posts et le poids des médias. Il écrit aussi la fiche du lot dans `content/archive/<batch>.json` (hook, légende, hashtags, jour) : committer ce fichier sur `main`.
+5. Sur `main` : ajouter les hooks du lot à `content/history.md`, committer `content/` (et `tools/` si modifié), pousser.
+
+**Tout contenu produit passe par ce circuit, sans exception.** Rien ne doit rester seulement dans une session. Si `publish.py` échoue, pousser le dossier du lot (médias + `posts.json`) sur une branche `pending/<AAAA-MM-JJ>` de ce repo, le signaler dans le rapport, et le prochain lot le publiera avec `publish.py` puis supprimera la branche.
 
 ## Règles de contenu
 - Stop Sugar : jamais de promesse médicale (« guérit », « traite »), jamais de culpabilisation, pas de chiffres inventés.
