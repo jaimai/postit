@@ -18,6 +18,9 @@ Thomas les poste depuis son téléphone via la page https://jaimai.github.io/pos
 
 **Tout contenu produit passe par ce circuit, sans exception.** Rien ne doit rester seulement dans une session. Si `publish.py` échoue, pousser le dossier du lot (médias + `posts.json`) sur une branche `pending/<AAAA-MM-JJ>` de ce repo, le signaler dans le rapport, et le prochain lot le publiera avec `publish.py` puis supprimera la branche.
 
+## Niveau visuel attendu
+La référence est le lot du 25/11 (voir `content/archive/2026-11-25.json` et ses médias sur le site) : cadre type « étiquette d'avertissement », bandeau de marque, petite étiquette au-dessus du titre, compteur 01/07, « swipe » en bas, couleurs pleines (encre, os, jaune, rouge pour Brutal ; fond clair, bleu et orange pour Stop Sugar). `tools/gen.py` est volontairement simple : l'améliorer pour atteindre ce niveau plutôt que de baisser la qualité. Garder les bruitages.
+
 ## Règles de contenu
 - Stop Sugar : jamais de promesse médicale (« guérit », « traite »), jamais de culpabilisation, pas de chiffres inventés.
 - Brutal Motivation : brutal mais jamais haineux, discriminant ou visant un groupe. Design « étiquette d'avertissement » (encre, os, rouge), polices Anton / Archivo.
