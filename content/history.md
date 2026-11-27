@@ -2,6 +2,34 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-11-27 | stopsugar | Survived Thanksgiving? Here's the plan for December.
+2026-11-27 | stopsugar | How to read a food label in 10 seconds
+2026-11-27 | stopsugar | What to say when someone offers you dessert
+2026-11-27 | stopsugar | Signs your sugar craving is habit, not hunger
+2026-11-27 | stopsugar | 9 PM and the kitchen is calling your name?
+2026-11-27 | stopsugar | Texts my sugar craving sends me at 3 PM
+2026-11-27 | stopsugar | Not a reason to end your streak:
+2026-11-27 | brutal | Rules nobody told you about discipline
+2026-11-27 | brutal | Rate your excuse out of 10
+2026-11-27 | brutal | Things that won't fix your life
+2026-11-27 | brutal | The 2-minute rule for lazy people
+2026-11-27 | brutal | Your phone has seen more of you than your goals have.
+2026-11-27 | brutal | My excuse texted me again.
+2026-11-27 | brutal | December is not a reason to stop.
+2026-11-27 | stressless | 5 tiny signs you need a reset, not a vacation
+2026-11-27 | stressless | What to do in every kind of stress weather
+2026-11-27 | stressless | Not all stress needs the same breath
+2026-11-27 | stressless | Never tell a stressed person to "calm down". Say this.
+2026-11-27 | stressless | Your shoulders are up by your ears. One breath with me.
+2026-11-27 | stressless | Sunday, 7 PM. The Monday feeling arrives early.
+2026-11-27 | stressless | Family dinner in 10 minutes. Stress: 8/10.
+2026-11-27 | alternly | Noël : 5 façons de partager le 24 et le 25
+2026-11-27 | alternly | Cadeaux de Noël : qui offre quoi, sans surenchère
+2026-11-27 | alternly | 5 phrases qui désamorcent une dispute avec l'autre parent
+2026-11-27 | alternly | Écrans, coucher, devoirs : les règles à aligner (ou pas)
+2026-11-27 | alternly | « Tu peux échanger ton week-end ? » La réponse qui évite 20 messages.
+2026-11-27 | alternly | Premier Noël séparé ? Ce qui aide vraiment.
+2026-11-27 | alternly | Ce qui ne devrait plus voyager dans le sac
 2026-11-26 | stopsugar | The first week without sugar is the loudest.
 2026-11-26 | stopsugar | Sugar is hiding in your "healthy" groceries
 2026-11-26 | brutal | You don't need more motivation.
