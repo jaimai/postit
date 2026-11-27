@@ -20,3 +20,10 @@ Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne
 2026-11-25 | brutal | Read this if you hit snooze today.
 2026-11-25 | brutal | Nobody claps for these. Do them anyway.
 2026-11-25 | brutal | CAUTION: Comfort zone. Nothing grows here.
+2026-11-22 | brutal | I asked an app to roast my excuses.
+2026-11-22 | brutal | 5 things to hear if you keep saying tomorrow.
+2026-11-22 | brutal | Your excuses, translated.
+2026-11-22 | brutal | Read this before you hit snooze again.
+2026-11-22 | brutal | Your day, on an honest receipt.
+2026-11-22 | brutal | Nobody is coming. Get up.
+2026-11-22 | brutal | Warning: side effects of later.
