@@ -1,6 +1,6 @@
 # postit — contenu organique à poster
 
-Ce repo produit et publie les posts (TikTok, Reels, carrousels) de Stop Sugar, Brutal Motivation et StressLess.
+Ce repo produit et publie les posts (TikTok, Reels, carrousels) de Stop Sugar, Brutal Motivation, StressLess et Alternly.
 Thomas les poste depuis son téléphone via la page https://jaimai.github.io/postit/ (GitHub Pages, branche `gh-pages`).
 
 ## Branches
@@ -9,7 +9,7 @@ Thomas les poste depuis son téléphone via la page https://jaimai.github.io/pos
 
 ## Produire un lot
 1. Écrire un fichier de spécification (JSON, une entrée par post) :
-   - vidéo : `{"dir": "<app>/<AAAA-MM-JJ>-v<n>", "app": "stopsugar|brutal|stressless", "type": "video", "beats": [[texte, secondes, "line"], ...]}`. Le 1er beat est le hook, visible dès la 1re image.
+   - vidéo : `{"dir": "<app>/<AAAA-MM-JJ>-v<n>", "app": "stopsugar|brutal|stressless|alternly", "type": "video", "beats": [[texte, secondes, "line"], ...]}`. Le 1er beat est le hook, visible dès la 1re image.
    - carrousel : `{"dir": "<app>/<AAAA-MM-JJ>-c<n>", "app": ..., "type": "carousel", "slides": [[titre, sous-titre], ...]}`. La 1re slide est le hook, la dernière l'appel à l'action.
 2. `python3 tools/gen.py <dossier_lot>/media <spec.json>` : vidéos 1080×1920 avec bruitages synthétisés (choc sur le hook, whoosh et pop à chaque changement de texte), carrousels 1080×1350. Des aperçus sont écrits dans `/tmp/check_*.png` : les regarder avant de publier.
 3. Écrire `<dossier_lot>/posts.json` : une entrée par post avec `id`, `app`, `batch`, `day` (jour de publication suggéré, AAAA-MM-JJ), `format` (video|carousel|image), `media` (chemins `media/...`), `poster` (vidéos : `media/.../poster.jpg`), `hook`, `caption`, `hashtags` (liste), `sound` (type de musique tendance suggérée, à ajouter par Thomas dans l'app).
@@ -24,6 +24,7 @@ La référence est le lot du 25/11 (voir `content/archive/2026-11-25.json` et se
 ## Règles de contenu
 - Stop Sugar : jamais de promesse médicale (« guérit », « traite »), jamais de culpabilisation, pas de chiffres inventés.
 - StressLess : « ton stress est une météo, il passe ». Un reset de 2 minutes avec Sora, un chat gris rond qui tient un petit nuage (son stress), sous un ciel qui reflète le niveau de stress (orage → ciel clair). Ton doux, jamais culpabilisant, jamais de promesse médicale (« soigne », « thérapie ») : l'app aide à gérer le stress et ne remplace pas un avis médical. Couleurs et polices : voir `docs/v3/` et `lib/sky.ts` du repo stresslessv2 (Bricolage Grotesque pour les titres, Literata pour le texte).
+- Alternly : app de coparentalité pour parents séparés (calendrier de garde alternée, dépenses partagées, échanges apaisés). Ton calme, centré sur les enfants, jamais de moquerie ou d'attaque envers l'autre parent, jamais de culpabilisation, jamais de conseil juridique présenté comme tel (renvoyer vers un avocat ou un médiateur), aucun cas réel ni enfant identifiable. Visuel clair et rassurant, couleurs du site alternly.
 - Brutal Motivation : brutal mais jamais haineux, discriminant ou visant un groupe. Design « étiquette d'avertissement » (encre, os, rouge), polices Anton / Archivo.
 - Jamais de musique sous copyright dans les fichiers : seulement les bruitages générés.
 - Le texte reste dans les zones sûres (250 px en haut et en bas des vidéos).

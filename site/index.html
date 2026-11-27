@@ -30,7 +30,7 @@ h2{font-size:15px;font-weight:700;color:var(--sub);margin:22px 2px 8px}
 .card.done{opacity:.55}
 .head{display:flex;gap:8px;align-items:center;padding:12px 14px}
 .chip{font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;color:#fff}
-.chip.stopsugar{background:#7e22ce}.chip.stressless{background:#2563a8}.chip.brutal{background:#0c0c0c;color:#efeae0;box-shadow:inset 0 0 0 2px #ff3d17}
+.chip.stopsugar{background:#7e22ce}.chip.stressless{background:#2563a8}.chip.alternly{background:#0f766e}.chip.brutal{background:#0c0c0c;color:#efeae0;box-shadow:inset 0 0 0 2px #ff3d17}
 .fmt{font-size:13px;color:var(--sub)}
 .media{background:#000}
 .media video{display:block;width:100%;max-height:70vh;background:#000}
@@ -61,6 +61,7 @@ h2{font-size:15px;font-weight:700;color:var(--sub);margin:22px 2px 8px}
 <button class="pill" data-app="stopsugar" aria-pressed="false">Stop Sugar</button>
 <button class="pill" data-app="brutal" aria-pressed="false">Brutal</button>
 <button class="pill" data-app="stressless" aria-pressed="false">StressLess</button>
+<button class="pill" data-app="alternly" aria-pressed="false">Alternly</button>
 <label class="hide"><input type="checkbox" id="hideDone" checked> Masquer postés</label>
 </div>
 <p class="count" id="count"></p>
@@ -68,7 +69,7 @@ h2{font-size:15px;font-weight:700;color:var(--sub);margin:22px 2px 8px}
 </main>
 <script>
 {
-const APPS={stopsugar:'Stop Sugar',brutal:'Brutal Motivation',stressless:'StressLess'};
+const APPS={stopsugar:'Stop Sugar',brutal:'Brutal Motivation',stressless:'StressLess',alternly:'Alternly'};
 const FMT={video:'Vidéo',carousel:'Carrousel',image:'Image'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let posts=[],app='all',done={};
