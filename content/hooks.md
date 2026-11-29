@@ -1,4 +1,4 @@
-# hooks.md — Stop Sugar & Brutal Motivation
+# hooks.md — Stop Sugar, Brutal Motivation, StressLess & Alternly
 
 _Créé le 2026-11-25. À relire avant chaque lot, et à compléter seulement s'il y a du nouveau._
 
@@ -36,3 +36,17 @@ _Créé le 2026-11-25. À relire avant chaque lot, et à compléter seulement s'
 - 2026-11-25 Brutal : warning/truth · Roast Me Monday · snooze · 5 lies · excuse translator · nobody claps · comfort zone.
 
 Sources : Buffer, « The Anatomy of a Great Hook » (buffer.com/resources/good-hooks) ; viral.app, « TikTok Hooks vs Instagram Hooks » (oct. 2026).
+
+
+## StressLess (anglais) — ajouté le 2026-11-29
+- Ce qui marche en bien-être doux : un geste immédiat dans la 1re seconde (« Inbox open. Chest tight. 90 seconds. »), des listes courtes « sauvegarde ça », une phrase de réassurance (« it passes »). Le visuel (ciel + Sora) fait le travail sans le son.
+- Structures : moment + sensation + durée (« Sunday, 7 PM… ») · « Try this before you reply » · météo du stress (storm → rain → overcast → clear) · « 5 places to reset where no one will notice ».
+- Vidéos : le ciel passe de l'orage au ciel clair du début à la fin, avec une preuve chiffrée type « 8/10 → 5/10 » (chiffre d'exemple, jamais présenté comme résultat de tous).
+- À éviter : promesses médicales (cures, treats, therapy), culpabilisation, « calm down ». Toujours « helps you manage stress, doesn't replace medical advice » dans la légende.
+
+## Alternly (français) — ajouté le 2026-11-29
+- Ce qui marche : l'utilité concrète pour les parents (phrases à copier, règles à enregistrer), des comparatifs de rythmes (1 sem./2, 2-2-3, 5-2-2-5), des exemples de messages « à reformuler / à envoyer », les moments de l'année (Noël, vacances, rentrée).
+- Structures : « X règles pour éviter… » · « 3 messages à envoyer, 3 à reformuler » · « Passage de relais : 3 phrases qui comptent » · question finale en commentaire (« Chez vous, c'est lequel ? »).
+- À éviter : moquerie ou attaque envers l'autre parent, culpabilisation, cas réels, conseil juridique présenté comme tel (toujours renvoyer vers un avocat ou un médiateur).
+
+Sources (lot du 29/11) : recherches web sur les hooks bien-être / respiration (hooked.so, virlo.ai, Buffer) ; peu de données publiques sur la niche coparentalité francophone, section fondée sur les règles de l'app.

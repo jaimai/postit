@@ -2,6 +2,34 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-11-29 | stopsugar | Day 3 without sugar and everything is annoying?
+2026-11-29 | stopsugar | The 10-minute rule for sugar cravings.
+2026-11-29 | stopsugar | Things I googled at 11 PM instead of eating cookies:
+2026-11-29 | stopsugar | 7 ways to say no to office treats (without being weird)
+2026-11-29 | stopsugar | 6 breakfast labels worth a second look
+2026-11-29 | stopsugar | That sugar craving is trying to tell you something
+2026-11-29 | stopsugar | The sneakiest sugar is the one you drink
+2026-11-29 | brutal | You don't hate Mondays. You hate your plan.
+2026-11-29 | brutal | I asked an app to rate my year.
+2026-11-29 | brutal | Motivation is a mood.
+2026-11-29 | brutal | 5 things you'll regret in December
+2026-11-29 | brutal | Year-end audit: 6 questions
+2026-11-29 | brutal | The "I'll start in January" lie
+2026-11-29 | brutal | Rules for people who say "I'm just tired"
+2026-11-29 | stressless | Inbox open. Chest tight. 90 seconds.
+2026-11-29 | stressless | Can't switch off at night?
+2026-11-29 | stressless | Stress isn't who you are.
+2026-11-29 | stressless | Sunday scaries? A 5-step Sunday reset
+2026-11-29 | stressless | 5 places to take a 2-minute reset (no one will notice)
+2026-11-29 | stressless | Holiday stress forecast: 6 skies and one small move each
+2026-11-29 | stressless | A 7-day path for a busier mind
+2026-11-29 | alternly | Un message à 23 h peut attendre.
+2026-11-29 | alternly | Passage de relais : 3 phrases qui comptent.
+2026-11-29 | alternly | Ton enfant doit savoir où il dort ce week-end.
+2026-11-29 | alternly | 1 semaine sur 2, 2-2-3, 5-2-2-5 : lequel pour quel enfant ?
+2026-11-29 | alternly | Dépenses partagées : 5 règles pour éviter les comptes d'apothicaire
+2026-11-29 | alternly | 3 messages à envoyer, 3 à reformuler
+2026-11-29 | alternly | Bulletin, médecin, dentiste : qui s'en occupe ?
 2026-11-27 | stopsugar | Survived Thanksgiving? Here's the plan for December.
 2026-11-27 | stopsugar | How to read a food label in 10 seconds
 2026-11-27 | stopsugar | What to say when someone offers you dessert

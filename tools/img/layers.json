@@ -1,0 +1,22 @@
+{
+  "body": {
+    "width": 640,
+    "height": 713
+  },
+  "cloud": {
+    "center_x": 0.4811,
+    "center_y": 0.6211,
+    "width_at_full": 0.3911,
+    "note": "fractions of the body image; cloud scales 1.1 (storm) to ~0.4 (clear) and cross-fades grey->white"
+  },
+  "expressions": [
+    "e1_calme",
+    "e2_tendu",
+    "e3_leve_les_yeux",
+    "e4_inspire",
+    "e5_soupir",
+    "e6_ronronne",
+    "e7_clin_lent",
+    "e8_joie"
+  ]
+}

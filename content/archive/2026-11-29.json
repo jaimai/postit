@@ -1,0 +1,770 @@
+[
+ {
+  "id": "stopsugar-2026-11-29-v1",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "video",
+  "media": [
+   "media/stopsugar/2026-11-29-v1/video.mp4"
+  ],
+  "poster": "media/stopsugar/2026-11-29-v1/poster.jpg",
+  "hook": "Day 3 without sugar and everything is annoying?",
+  "caption": "Day 3 feels loud for a lot of people. Not because you're doing it wrong, but because a habit is being asked to change. Be gentle: water, a short walk, a real meal, and write the craving down instead of fighting it.\n\n📌 Save this for the day you need it.\n\nStop Sugar tracks your days, logs cravings and has a panic mode for the hard moments. Not medical advice.",
+  "hashtags": [
+   "#stopsugar",
+   "#sugarfree",
+   "#quitsugar",
+   "#sugarcravings",
+   "#day3",
+   "#habits",
+   "#nosugarchallenge",
+   "#healthyhabits"
+  ],
+  "sound": "Calm lo-fi beat, soft and steady"
+ },
+ {
+  "id": "stopsugar-2026-11-29-v2",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "video",
+  "media": [
+   "media/stopsugar/2026-11-29-v2/video.mp4"
+  ],
+  "poster": "media/stopsugar/2026-11-29-v2/poster.jpg",
+  "hook": "The 10-minute rule for sugar cravings.",
+  "caption": "The 10-minute rule: when the craving hits, don't argue with it. Start a timer, do something else, and see where you are when it rings. If you still want it, eat it on purpose and enjoy it. That's data, not failure.\n\n📌 Save for your next 3 PM.\n\nStop Sugar has a craving log and a panic mode to ride out the wave.",
+  "hashtags": [
+   "#stopsugar",
+   "#sugarcravings",
+   "#10minuterule",
+   "#sugarfree",
+   "#cravings",
+   "#habitchange",
+   "#healthyliving",
+   "#nosugar"
+  ],
+  "sound": "Upbeat minimal tick-tock beat"
+ },
+ {
+  "id": "stopsugar-2026-11-29-v3",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "video",
+  "media": [
+   "media/stopsugar/2026-11-29-v3/video.mp4"
+  ],
+  "poster": "media/stopsugar/2026-11-29-v3/poster.jpg",
+  "hook": "Things I googled at 11 PM instead of eating cookies:",
+  "caption": "We've all been there at 11 PM: not hungry, just negotiating with the fridge. Next time, try googling less and logging the craving instead. It passes faster than it feels like it will.\n\nWhat did you google last? Tell me below 👇\n\nStop Sugar: day counter, craving log, panic mode.",
+  "hashtags": [
+   "#stopsugar",
+   "#sugarfree",
+   "#latenightcravings",
+   "#relatable",
+   "#sugarcravings",
+   "#snacking",
+   "#quitsugar",
+   "#funny"
+  ],
+  "sound": "Funny trending sound about midnight snacking"
+ },
+ {
+  "id": "stopsugar-2026-11-29-c1",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-11-29-c1/01.png",
+   "media/stopsugar/2026-11-29-c1/02.png",
+   "media/stopsugar/2026-11-29-c1/03.png",
+   "media/stopsugar/2026-11-29-c1/04.png",
+   "media/stopsugar/2026-11-29-c1/05.png",
+   "media/stopsugar/2026-11-29-c1/06.png",
+   "media/stopsugar/2026-11-29-c1/07.png",
+   "media/stopsugar/2026-11-29-c1/08.png"
+  ],
+  "hook": "7 ways to say no to office treats (without being weird)",
+  "caption": "Office treats are a social thing, not just a sugar thing. A short, friendly \"I'm good, thanks\" is enough, and picking one treat on purpose is a choice, not a slip.\n\n📌 Save it and send it to the colleague who always brings donuts.\n\nStop Sugar: streaks, a craving log and a panic mode. No guilt, just data.",
+  "hashtags": [
+   "#stopsugar",
+   "#officelife",
+   "#sugarfree",
+   "#quitsugar",
+   "#workhacks",
+   "#healthyhabits",
+   "#cravings",
+   "#nosugar"
+  ],
+  "sound": "Light office-vibes instrumental"
+ },
+ {
+  "id": "stopsugar-2026-11-29-c2",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-11-29-c2/01.png",
+   "media/stopsugar/2026-11-29-c2/02.png",
+   "media/stopsugar/2026-11-29-c2/03.png",
+   "media/stopsugar/2026-11-29-c2/04.png",
+   "media/stopsugar/2026-11-29-c2/05.png",
+   "media/stopsugar/2026-11-29-c2/06.png",
+   "media/stopsugar/2026-11-29-c2/07.png",
+   "media/stopsugar/2026-11-29-c2/08.png"
+  ],
+  "hook": "6 breakfast labels worth a second look",
+  "caption": "Breakfast is where sugar sneaks in the quietest. You don't need to be perfect, just curious: look for \"Added sugars\" on the label and compare two products per serving.\n\n📌 Save this before your next grocery run.\n\nStop Sugar has a barcode scanner to help you read labels faster.",
+  "hashtags": [
+   "#stopsugar",
+   "#readthelabel",
+   "#addedsugar",
+   "#breakfastideas",
+   "#grocerytips",
+   "#sugarfree",
+   "#healthyeating",
+   "#quitsugar"
+  ],
+  "sound": "Morning acoustic feel-good track"
+ },
+ {
+  "id": "stopsugar-2026-11-29-c3",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-11-29-c3/01.png",
+   "media/stopsugar/2026-11-29-c3/02.png",
+   "media/stopsugar/2026-11-29-c3/03.png",
+   "media/stopsugar/2026-11-29-c3/04.png",
+   "media/stopsugar/2026-11-29-c3/05.png",
+   "media/stopsugar/2026-11-29-c3/06.png",
+   "media/stopsugar/2026-11-29-c3/07.png",
+   "media/stopsugar/2026-11-29-c3/08.png"
+  ],
+  "hook": "That sugar craving is trying to tell you something",
+  "caption": "A craving isn't always about sugar. Sometimes it's tired, stressed, bored, or just 3 PM. Naming it first gives you a real choice instead of an automatic one.\n\n📌 Save this decoder.\n\nWhich one is yours most often? Comment the number 👇\n\nStop Sugar: craving log, panic mode, streaks.",
+  "hashtags": [
+   "#stopsugar",
+   "#cravings",
+   "#sugarcravings",
+   "#emotionaleating",
+   "#habits",
+   "#mindfuleating",
+   "#quitsugar",
+   "#selfawareness"
+  ],
+  "sound": "Soft reflective piano"
+ },
+ {
+  "id": "stopsugar-2026-11-29-c4",
+  "app": "stopsugar",
+  "batch": "2026-11-29",
+  "day": "2026-12-03",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-11-29-c4/01.png",
+   "media/stopsugar/2026-11-29-c4/02.png",
+   "media/stopsugar/2026-11-29-c4/03.png",
+   "media/stopsugar/2026-11-29-c4/04.png",
+   "media/stopsugar/2026-11-29-c4/05.png",
+   "media/stopsugar/2026-11-29-c4/06.png",
+   "media/stopsugar/2026-11-29-c4/07.png",
+   "media/stopsugar/2026-11-29-c4/08.png"
+  ],
+  "hook": "The sneakiest sugar is the one you drink",
+  "caption": "You don't have to quit everything at once. Pick one drink, swap it this week, and see how it feels. Small, boring, repeatable changes are the ones that stick.\n\n📌 Save this list.\n\nStop Sugar helps you track days, cravings and wins. No guilt, no shame.",
+  "hashtags": [
+   "#stopsugar",
+   "#sugarfreedrinks",
+   "#drinkswaps",
+   "#quitsoda",
+   "#healthyhabits",
+   "#sugarfree",
+   "#hydration",
+   "#smallsteps"
+  ],
+  "sound": "Fresh upbeat pop instrumental"
+ },
+ {
+  "id": "brutal-2026-11-29-v1",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-11-29-v1/video.mp4"
+  ],
+  "poster": "media/brutal/2026-11-29-v1/poster.jpg",
+  "hook": "You don't hate Mondays. You hate your plan.",
+  "caption": "Mondays get blamed for a lot. Most of the time the day is fine, the plan just doesn't exist. Write three things tonight. Do the first one before you check your phone.\n\n📌 Save it. Screenshot your three things in the comments 👇\n\nBrutal Motivation: honest quotes, no filter.",
+  "hashtags": [
+   "#brutalmotivation",
+   "#mondaymotivation",
+   "#discipline",
+   "#nofilter",
+   "#selfimprovement",
+   "#mindset",
+   "#accountability",
+   "#motivation"
+  ],
+  "sound": "Dark cinematic bass-heavy trending sound"
+ },
+ {
+  "id": "brutal-2026-11-29-v2",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-11-29-v2/video.mp4"
+  ],
+  "poster": "media/brutal/2026-11-29-v2/poster.jpg",
+  "hook": "I asked an app to rate my year.",
+  "caption": "Roast Me doesn't lie. If your year was a text thread, how would it read? The good news: it isn't over, and one honest month beats a perfect resolution.\n\nComment what the app would say about your year 👇\n\nBrutal Motivation: roast your excuses, then use them.",
+  "hashtags": [
+   "#roastme",
+   "#brutalmotivation",
+   "#yearinreview",
+   "#nofilter",
+   "#discipline",
+   "#motivation",
+   "#selfimprovement",
+   "#honesty"
+  ],
+  "sound": "Punchy hip-hop beat, short loop"
+ },
+ {
+  "id": "brutal-2026-11-29-v3",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-11-29-v3/video.mp4"
+  ],
+  "poster": "media/brutal/2026-11-29-v3/poster.jpg",
+  "hook": "Motivation is a mood.",
+  "caption": "You will not always feel like it. That's not a flaw, that's Tuesday. Decide the time, show up, and let the feeling catch up later.\n\n📌 Save this for the next day you feel flat.\n\nBrutal Motivation: no hype, just honest quotes.",
+  "hashtags": [
+   "#discipline",
+   "#motivation",
+   "#brutalmotivation",
+   "#mindset",
+   "#nofilter",
+   "#consistency",
+   "#selfdiscipline",
+   "#grind"
+  ],
+  "sound": "Slow dramatic build, then drop"
+ },
+ {
+  "id": "brutal-2026-11-29-c1",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-11-29-c1/01.png",
+   "media/brutal/2026-11-29-c1/02.png",
+   "media/brutal/2026-11-29-c1/03.png",
+   "media/brutal/2026-11-29-c1/04.png",
+   "media/brutal/2026-11-29-c1/05.png",
+   "media/brutal/2026-11-29-c1/06.png",
+   "media/brutal/2026-11-29-c1/07.png",
+   "media/brutal/2026-11-29-c1/08.png"
+  ],
+  "hook": "5 things you'll regret in December",
+  "caption": "Not a threat, a heads-up. December is still long enough to change the story. Pick ONE thing from this list and fix it before you sleep.\n\n📌 Save it. Send it to the friend who always says \"Monday\".\n\nBrutal Motivation: honest quotes in the tone you choose.",
+  "hashtags": [
+   "#brutalmotivation",
+   "#december",
+   "#yearend",
+   "#discipline",
+   "#nofilter",
+   "#selfimprovement",
+   "#accountability",
+   "#mindset"
+  ],
+  "sound": "Dark motivational trending audio"
+ },
+ {
+  "id": "brutal-2026-11-29-c2",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-11-29-c2/01.png",
+   "media/brutal/2026-11-29-c2/02.png",
+   "media/brutal/2026-11-29-c2/03.png",
+   "media/brutal/2026-11-29-c2/04.png",
+   "media/brutal/2026-11-29-c2/05.png",
+   "media/brutal/2026-11-29-c2/06.png",
+   "media/brutal/2026-11-29-c2/07.png",
+   "media/brutal/2026-11-29-c2/08.png"
+  ],
+  "hook": "Year-end audit: 6 questions",
+  "caption": "Six questions, no fluff. If you answer them honestly, you'll know exactly where the year went and where the next one starts.\n\n📌 Save it. Come back in 30 days and compare.\n\nBrutal Motivation: confrontational truth, tone of your choice.",
+  "hashtags": [
+   "#yearinreview",
+   "#brutalmotivation",
+   "#selfaudit",
+   "#discipline",
+   "#goalsetting",
+   "#nofilter",
+   "#accountability",
+   "#2027goals"
+  ],
+  "sound": "Minimal dark ambient trending"
+ },
+ {
+  "id": "brutal-2026-11-29-c3",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-11-29-c3/01.png",
+   "media/brutal/2026-11-29-c3/02.png",
+   "media/brutal/2026-11-29-c3/03.png",
+   "media/brutal/2026-11-29-c3/04.png",
+   "media/brutal/2026-11-29-c3/05.png",
+   "media/brutal/2026-11-29-c3/06.png",
+   "media/brutal/2026-11-29-c3/07.png",
+   "media/brutal/2026-11-29-c3/08.png"
+  ],
+  "hook": "The \"I'll start in January\" lie",
+  "caption": "January is not a magic reset button. Whatever you're saving for 1st January, you can try for ten minutes today. Tell me what your ten minutes are 👇\n\nBrutal Motivation: honest quotes, no sugarcoating.",
+  "hashtags": [
+   "#brutalmotivation",
+   "#newyearsresolution",
+   "#startnow",
+   "#discipline",
+   "#motivation",
+   "#nofilter",
+   "#mindset",
+   "#excuses"
+  ],
+  "sound": "Hard bass phonk-style trending sound"
+ },
+ {
+  "id": "brutal-2026-11-29-c4",
+  "app": "brutal",
+  "batch": "2026-11-29",
+  "day": "2026-12-03",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-11-29-c4/01.png",
+   "media/brutal/2026-11-29-c4/02.png",
+   "media/brutal/2026-11-29-c4/03.png",
+   "media/brutal/2026-11-29-c4/04.png",
+   "media/brutal/2026-11-29-c4/05.png",
+   "media/brutal/2026-11-29-c4/06.png",
+   "media/brutal/2026-11-29-c4/07.png",
+   "media/brutal/2026-11-29-c4/08.png"
+  ],
+  "hook": "Rules for people who say \"I'm just tired\"",
+  "caption": "There's tired and there's tired. This one isn't about pushing through everything, it's about telling the difference. Rest on purpose, then restart on purpose.\n\n📌 Save for the next time you hear yourself say it.\n\nBrutal Motivation: brutal on excuses, never on people.",
+  "hashtags": [
+   "#brutalmotivation",
+   "#tired",
+   "#discipline",
+   "#mindset",
+   "#nofilter",
+   "#burnoutawareness",
+   "#honesty",
+   "#selfimprovement"
+  ],
+  "sound": "Lo-fi bass dark mood"
+ },
+ {
+  "id": "stressless-2026-11-29-v1",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-11-29-v1/video.mp4"
+  ],
+  "poster": "media/stressless/2026-11-29-v1/poster.jpg",
+  "hook": "Inbox open. Chest tight. 90 seconds.",
+  "caption": "When your inbox is loud, a few slow breaths can help you feel steadier before you answer. Two short sips in, one long exhale out. Notice the sky change.\n\nStressLess is a 2-minute reset with Sora, the cat who holds a small cloud. It helps you manage stress and doesn't replace medical advice.\n\n📌 Save this for your next busy afternoon.",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathingexercise",
+   "#2minutereset",
+   "#calm",
+   "#workstress",
+   "#mentalwellness",
+   "#breathwork"
+  ],
+  "sound": "Soft ambient pad with light rain"
+ },
+ {
+  "id": "stressless-2026-11-29-v2",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-11-29-v2/video.mp4"
+  ],
+  "poster": "media/stressless/2026-11-29-v2/poster.jpg",
+  "hook": "Can't switch off at night?",
+  "caption": "A longer exhale can be a gentle way to wind down. Try 4 in, 6 out, five times. There's no right or wrong, just a bit of space between you and the day.\n\nStressLess has a 7-day sleep path with short evening sessions. It helps you manage stress; it doesn't replace medical advice.\n\n📌 Save for tonight.",
+  "hashtags": [
+   "#stressless",
+   "#sleepbetter",
+   "#windown",
+   "#breathwork",
+   "#eveningroutine",
+   "#calm",
+   "#relax",
+   "#sleeproutine"
+  ],
+  "sound": "Dreamy soft piano"
+ },
+ {
+  "id": "stressless-2026-11-29-v3",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-11-29-v3/video.mp4"
+  ],
+  "poster": "media/stressless/2026-11-29-v3/poster.jpg",
+  "hook": "Stress isn't who you are.",
+  "caption": "Stress is a lot easier to live with when you treat it like weather: it moves. You don't have to fix the whole sky today, just do one small thing under it.\n\nSave this for the next storm ☁️ → ☀️\n\nStressLess helps you manage stress with a 2-minute reset. It doesn't replace medical advice.",
+  "hashtags": [
+   "#stressless",
+   "#stressisweather",
+   "#mentalhealthawareness",
+   "#selfcare",
+   "#calm",
+   "#anxietytips",
+   "#gentlereminder",
+   "#wellness"
+  ],
+  "sound": "Gentle uplifting acoustic"
+ },
+ {
+  "id": "stressless-2026-11-29-c1",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-11-29-c1/01.png",
+   "media/stressless/2026-11-29-c1/02.png",
+   "media/stressless/2026-11-29-c1/03.png",
+   "media/stressless/2026-11-29-c1/04.png",
+   "media/stressless/2026-11-29-c1/05.png",
+   "media/stressless/2026-11-29-c1/06.png",
+   "media/stressless/2026-11-29-c1/07.png",
+   "media/stressless/2026-11-29-c1/08.png"
+  ],
+  "hook": "Sunday scaries? A 5-step Sunday reset",
+  "caption": "The Monday feeling often arrives early. This five-step reset takes about ten minutes and leaves you with one clear next step.\n\n📌 Save it for your next Sunday evening.\n\nStressLess is a 2-minute reset with Sora. It helps you manage stress and doesn't replace medical advice.",
+  "hashtags": [
+   "#stressless",
+   "#sundayscaries",
+   "#sundayreset",
+   "#mondaymotivation",
+   "#calm",
+   "#selfcare",
+   "#anxietyrelief",
+   "#routine"
+  ],
+  "sound": "Cozy Sunday lo-fi"
+ },
+ {
+  "id": "stressless-2026-11-29-c2",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-11-29-c2/01.png",
+   "media/stressless/2026-11-29-c2/02.png",
+   "media/stressless/2026-11-29-c2/03.png",
+   "media/stressless/2026-11-29-c2/04.png",
+   "media/stressless/2026-11-29-c2/05.png",
+   "media/stressless/2026-11-29-c2/06.png",
+   "media/stressless/2026-11-29-c2/07.png",
+   "media/stressless/2026-11-29-c2/08.png"
+  ],
+  "hook": "5 places to take a 2-minute reset (no one will notice)",
+  "caption": "You don't need a yoga mat to feel steadier. A slow exhale works almost anywhere, and nobody has to know you're doing it.\n\n📌 Save for the day you need a quiet minute in a loud place.\n\nStressLess helps you manage stress; it doesn't replace medical advice.",
+  "hashtags": [
+   "#stressless",
+   "#breathwork",
+   "#stressrelief",
+   "#anxietytips",
+   "#workstress",
+   "#calm",
+   "#2minutereset",
+   "#mentalwellness"
+  ],
+  "sound": "Light breezy ambient"
+ },
+ {
+  "id": "stressless-2026-11-29-c3",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-11-29-c3/01.png",
+   "media/stressless/2026-11-29-c3/02.png",
+   "media/stressless/2026-11-29-c3/03.png",
+   "media/stressless/2026-11-29-c3/04.png",
+   "media/stressless/2026-11-29-c3/05.png",
+   "media/stressless/2026-11-29-c3/06.png",
+   "media/stressless/2026-11-29-c3/07.png",
+   "media/stressless/2026-11-29-c3/08.png"
+  ],
+  "hook": "Holiday stress forecast: 6 skies and one small move each",
+  "caption": "The holidays can bring every kind of weather in one day. Pick the sky you're under right now and try the small move.\n\nStressLess is a 2-minute reset with Sora, the cat holding a tiny cloud. It helps you manage stress and doesn't replace medical advice.\n\n📌 Save for the week you need it.",
+  "hashtags": [
+   "#stressless",
+   "#holidaystress",
+   "#december",
+   "#calm",
+   "#selfcare",
+   "#stressrelief",
+   "#mentalwellness",
+   "#familyholidays"
+  ],
+  "sound": "Warm holiday-adjacent soft instrumental"
+ },
+ {
+  "id": "stressless-2026-11-29-c4",
+  "app": "stressless",
+  "batch": "2026-11-29",
+  "day": "2026-12-03",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-11-29-c4/01.png",
+   "media/stressless/2026-11-29-c4/02.png",
+   "media/stressless/2026-11-29-c4/03.png",
+   "media/stressless/2026-11-29-c4/04.png",
+   "media/stressless/2026-11-29-c4/05.png",
+   "media/stressless/2026-11-29-c4/06.png",
+   "media/stressless/2026-11-29-c4/07.png",
+   "media/stressless/2026-11-29-c4/08.png"
+  ],
+  "hook": "A 7-day path for a busier mind",
+  "caption": "Seven small days. One short session at a time. No pressure to be perfect: the goal is to notice how your sky changes.\n\nStressLess has 3 seven-day programs: sleep, work and rumination. It helps you manage stress and doesn't replace medical advice.\n\n📌 Save it and start tonight.",
+  "hashtags": [
+   "#stressless",
+   "#7daychallenge",
+   "#sleepbetter",
+   "#worklifebalance",
+   "#rumination",
+   "#calm",
+   "#habits",
+   "#mentalwellness"
+  ],
+  "sound": "Hopeful soft piano with gentle build"
+ },
+ {
+  "id": "alternly-2026-11-29-v1",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "video",
+  "media": [
+   "media/alternly/2026-11-29-v1/video.mp4"
+  ],
+  "poster": "media/alternly/2026-11-29-v1/poster.jpg",
+  "hook": "Un message à 23 h peut attendre.",
+  "caption": "Beaucoup de tensions naissent de messages envoyés trop tard ou trop vite. Une règle simple : sauf urgence pour l'enfant, ça attend le matin.\n\nEt chez vous, vous avez une règle d'horaire ? Dites-le en commentaire 👇\n\n📌 Enregistrez pour en parler avec l'autre parent. En cas de besoin juridique, rapprochez-vous d'un avocat ou d'un médiateur.",
+  "hashtags": [
+   "#coparentalite",
+   "#parentsseparés",
+   "#gardealternee",
+   "#communicationapaisee",
+   "#parentalite",
+   "#separation",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Piano doux, calme"
+ },
+ {
+  "id": "alternly-2026-11-29-v2",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "video",
+  "media": [
+   "media/alternly/2026-11-29-v2/video.mp4"
+  ],
+  "poster": "media/alternly/2026-11-29-v2/poster.jpg",
+  "hook": "Passage de relais : 3 phrases qui comptent.",
+  "caption": "Au moment de passer le relais, trois infos concrètes valent mieux que dix explications : repas, devoirs, humeur. L'enfant arrive mieux accueilli, et vous évitez les malentendus.\n\n📌 Enregistrez avant vendredi.\n\nAlternly : calendrier de garde, dépenses partagées et échanges apaisés.",
+  "hashtags": [
+   "#coparentalite",
+   "#passagederelais",
+   "#gardealternee",
+   "#parentsseparés",
+   "#communication",
+   "#parentalite",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Guitare acoustique légère"
+ },
+ {
+  "id": "alternly-2026-11-29-v3",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "video",
+  "media": [
+   "media/alternly/2026-11-29-v3/video.mp4"
+  ],
+  "poster": "media/alternly/2026-11-29-v3/poster.jpg",
+  "hook": "Ton enfant doit savoir où il dort ce week-end.",
+  "caption": "Pour un enfant, savoir où il dort et avec qui rend la semaine plus sereine. Un calendrier partagé simple aide aussi les adultes à arrêter de se redemander les dates.\n\n📌 Enregistrez pour en parler avec l'autre parent.\n\nPour toute question juridique, un avocat ou un médiateur saura vous guider.",
+  "hashtags": [
+   "#coparentalite",
+   "#gardealternee",
+   "#calendrierpartage",
+   "#parentsseparés",
+   "#parentalite",
+   "#enfantsdabord",
+   "#separation",
+   "#alternly"
+  ],
+  "sound": "Mélodie douce rassurante"
+ },
+ {
+  "id": "alternly-2026-11-29-c1",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-11-30",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-11-29-c1/01.png",
+   "media/alternly/2026-11-29-c1/02.png",
+   "media/alternly/2026-11-29-c1/03.png",
+   "media/alternly/2026-11-29-c1/04.png",
+   "media/alternly/2026-11-29-c1/05.png",
+   "media/alternly/2026-11-29-c1/06.png",
+   "media/alternly/2026-11-29-c1/07.png",
+   "media/alternly/2026-11-29-c1/08.png"
+  ],
+  "hook": "1 semaine sur 2, 2-2-3, 5-2-2-5 : lequel pour quel enfant ?",
+  "caption": "Il n'existe pas de rythme idéal : ça dépend de l'âge de l'enfant, de la distance entre les foyers et de vos contraintes. Ce post n'est pas un conseil juridique : pour décider ensemble, un médiateur ou un avocat peut vous accompagner.\n\nQuel rythme avez-vous ? Dites-le en commentaire 👇\n\n📌 Enregistrez pour en discuter.",
+  "hashtags": [
+   "#gardealternee",
+   "#coparentalite",
+   "#rythmedegarde",
+   "#parentsseparés",
+   "#residencealternee",
+   "#parentalite",
+   "#separation",
+   "#alternly"
+  ],
+  "sound": "Instrumental chaleureux"
+ },
+ {
+  "id": "alternly-2026-11-29-c2",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-12-01",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-11-29-c2/01.png",
+   "media/alternly/2026-11-29-c2/02.png",
+   "media/alternly/2026-11-29-c2/03.png",
+   "media/alternly/2026-11-29-c2/04.png",
+   "media/alternly/2026-11-29-c2/05.png",
+   "media/alternly/2026-11-29-c2/06.png",
+   "media/alternly/2026-11-29-c2/07.png",
+   "media/alternly/2026-11-29-c2/08.png"
+  ],
+  "hook": "Dépenses partagées : 5 règles pour éviter les comptes d'apothicaire",
+  "caption": "L'argent est une source de friction fréquente. Avec quelques règles simples et un seul endroit pour tout noter, vous gagnez du temps et de la sérénité, surtout pour les enfants.\n\n📌 Enregistrez pour en parler avec l'autre parent.\n\nCe post n'est pas un conseil juridique : en cas de doute, rapprochez-vous d'un avocat ou d'un médiateur.",
+  "hashtags": [
+   "#coparentalite",
+   "#depensespartagees",
+   "#gardealternee",
+   "#parentsseparés",
+   "#budgetfamille",
+   "#pensionalimentaire",
+   "#parentalite",
+   "#alternly"
+  ],
+  "sound": "Jazz doux, feutré"
+ },
+ {
+  "id": "alternly-2026-11-29-c3",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-12-02",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-11-29-c3/01.png",
+   "media/alternly/2026-11-29-c3/02.png",
+   "media/alternly/2026-11-29-c3/03.png",
+   "media/alternly/2026-11-29-c3/04.png",
+   "media/alternly/2026-11-29-c3/05.png",
+   "media/alternly/2026-11-29-c3/06.png",
+   "media/alternly/2026-11-29-c3/07.png",
+   "media/alternly/2026-11-29-c3/08.png"
+  ],
+  "hook": "3 messages à envoyer, 3 à reformuler",
+  "caption": "On ne contrôle pas la réponse de l'autre, mais on contrôle le ton du message. Ces exemples sont à adapter : factuels, courts, centrés sur l'enfant.\n\nLequel vous aurait servi cette semaine ? 👇\n\n📌 Enregistrez pour vos prochains messages.",
+  "hashtags": [
+   "#coparentalite",
+   "#communicationapaisee",
+   "#parentsseparés",
+   "#gardealternee",
+   "#messageapaise",
+   "#parentalite",
+   "#separation",
+   "#alternly"
+  ],
+  "sound": "Piano minimaliste doux"
+ },
+ {
+  "id": "alternly-2026-11-29-c4",
+  "app": "alternly",
+  "batch": "2026-11-29",
+  "day": "2026-12-03",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-11-29-c4/01.png",
+   "media/alternly/2026-11-29-c4/02.png",
+   "media/alternly/2026-11-29-c4/03.png",
+   "media/alternly/2026-11-29-c4/04.png",
+   "media/alternly/2026-11-29-c4/05.png",
+   "media/alternly/2026-11-29-c4/06.png",
+   "media/alternly/2026-11-29-c4/07.png",
+   "media/alternly/2026-11-29-c4/08.png"
+  ],
+  "hook": "Bulletin, médecin, dentiste : qui s'en occupe ?",
+  "caption": "Entre deux foyers, les petites tâches peuvent se perdre. Savoir qui s'occupe de quoi simplifie tout, et l'enfant le ressent.\n\n📌 Enregistrez pour la rentrée de janvier.\n\nAlternly : calendrier de garde, dépenses partagées, échanges apaisés.",
+  "hashtags": [
+   "#coparentalite",
+   "#organisation",
+   "#gardealternee",
+   "#parentsseparés",
+   "#sante",
+   "#parentalite",
+   "#calendrierpartage",
+   "#alternly"
+  ],
+  "sound": "Instrumental positif et doux"
+ }
+]
