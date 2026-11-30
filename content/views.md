@@ -1,4 +1,4 @@
-# Test HyperFrames : vues comparées
+# Test HyperFrames : vues comparées (EN PAUSE depuis le 30/11/2026)
 
 Une vidéo HyperFrames par semaine (StressLess) contre les vidéos classiques StressLess de la même semaine.
 Thomas donne les vues (TikTok / Instagram) environ 7 jours après publication ; Claude les note ici.
