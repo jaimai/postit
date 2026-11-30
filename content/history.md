@@ -2,6 +2,7 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-11-30 | stressless | Your chest is a storm right now. (HyperFrames)
 2026-11-29 | stopsugar | Day 3 without sugar and everything is annoying?
 2026-11-29 | stopsugar | The 10-minute rule for sugar cravings.
 2026-11-29 | stopsugar | Things I googled at 11 PM instead of eating cookies:

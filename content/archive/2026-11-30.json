@@ -1,0 +1,27 @@
+[
+ {
+  "id": "stressless-2026-11-30-hf1",
+  "app": "stressless",
+  "batch": "2026-11-30",
+  "day": "2026-12-03",
+  "format": "video",
+  "method": "hyperframes",
+  "media": [
+   "media/stressless/2026-11-30-hf1/video.mp4"
+  ],
+  "poster": "media/stressless/2026-11-30-hf1/poster.jpg",
+  "hook": "Your chest is a storm right now.",
+  "caption": "You don't have to fix the whole sky. Two slow breaths, a longer exhale, and let the weather move a little.\n\nStressLess is a 2-minute reset with Sora, the cat who holds a small cloud. It helps you manage stress and doesn't replace medical advice.\n\n📌 Save this for the next storm.",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathingexercise",
+   "#2minutereset",
+   "#calm",
+   "#breathwork",
+   "#mentalwellness",
+   "#selfcare"
+  ],
+  "sound": "Soft ambient pad with light rain"
+ }
+]
