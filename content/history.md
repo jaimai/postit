@@ -2,6 +2,34 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-02 | stopsugar | Sugar craving at 4 PM? Give it 90 seconds.
+2026-12-02 | stopsugar | Day 5 without sugar? You're bored, not weak.
+2026-12-02 | stopsugar | Do this math: what does your sugar habit cost per month?
+2026-12-02 | stopsugar | Hunger or habit? 5 questions to ask first.
+2026-12-02 | stopsugar | 5 words on a label that mean added sugar.
+2026-12-02 | stopsugar | Your December sugar plan: 6 situations, 6 moves.
+2026-12-02 | stopsugar | Broke your streak? Restart in 4 steps.
+2026-12-02 | brutal | I asked an app to roast my to-do list.
+2026-12-02 | brutal | Your future self just texted: "Please."
+2026-12-02 | brutal | Less than a month left. Spend it.
+2026-12-02 | brutal | Signs you're 'resting' when you're hiding.
+2026-12-02 | brutal | How to start when you do not feel like it.
+2026-12-02 | brutal | Things you do instead of the one thing.
+2026-12-02 | brutal | 5 questions to ask before you cancel on yourself.
+2026-12-02 | stressless | Tabs open. Jaw tight. Try this.
+2026-12-02 | stressless | Stress at 8? Start with the exhale.
+2026-12-02 | stressless | It's just weather. It passes.
+2026-12-02 | stressless | Before the meeting: a 60-second reset.
+2026-12-02 | stressless | Stress weather report: which sky are you today?
+2026-12-02 | stressless | 5 things to tell yourself at 8/10.
+2026-12-02 | stressless | A calmer evening: 4 small steps.
+2026-12-02 | alternly | Le sac est prêt ? La checklist du vendredi.
+2026-12-02 | alternly | Vacances de Noël : décidez maintenant, pas le 20.
+2026-12-02 | alternly | Avant d'envoyer ce message : 3 questions.
+2026-12-02 | alternly | Rentrée de janvier : 5 choses à caler avec l'autre parent.
+2026-12-02 | alternly | 4 phrases pour dire non sans conflit.
+2026-12-02 | alternly | Il change de maison : 6 petits rituels qui rassurent.
+2026-12-02 | alternly | Anniversaire : deux maisons, une fête. 5 idées.
 2026-11-30 | stressless | Your chest is a storm right now. (HyperFrames)
 2026-11-29 | stopsugar | Day 3 without sugar and everything is annoying?
 2026-11-29 | stopsugar | The 10-minute rule for sugar cravings.
