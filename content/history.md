@@ -2,6 +2,34 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-06 | stopsugar | Holiday cookie tin on the counter? Try this first.
+2026-12-06 | stopsugar | Holiday party sugar plan: 5 moves
+2026-12-06 | stopsugar | Day 14 without sugar? Here's what nobody mentions.
+2026-12-06 | stopsugar | 5 ways to order coffee with less sugar
+2026-12-06 | stopsugar | 'No added sugar' doesn't mean sugar-free
+2026-12-06 | stopsugar | Office party. Dessert table. Your move.
+2026-12-06 | stopsugar | After-dinner craving? 6 things to do for 10 minutes
+2026-12-06 | brutal | Stop planning January. Start Monday.
+2026-12-06 | brutal | 5 excuses that expire this month
+2026-12-06 | brutal | I asked an app how many times I said 'later' this year.
+2026-12-06 | brutal | Signs you're waiting for permission
+2026-12-06 | brutal | 6 things to cut before January
+2026-12-06 | brutal | Warning: your comfort zone is renewing automatically.
+2026-12-06 | brutal | Rate your December: 6 honest questions
+2026-12-06 | stressless | Gift list open. Heart racing. 60 seconds.
+2026-12-06 | stressless | Holiday travel stress: 5 tiny resets
+2026-12-06 | stressless | Replaying that conversation again?
+2026-12-06 | stressless | 5 things to tell yourself when you're running late
+2026-12-06 | stressless | The cyclic sigh in 5 slides
+2026-12-06 | stressless | Waiting room. Phone in hand. Try this instead.
+2026-12-06 | stressless | 3 programs of 7 days: which sky is yours?
+2026-12-06 | alternly | Dimanche soir, retour chez l'autre parent : 3 gestes qui aident.
+2026-12-06 | alternly | Rythme 2-2-3 : pour quels enfants ?
+2026-12-06 | alternly | Noël approche : le planning est-il écrit ?
+2026-12-06 | alternly | Vacances d'hiver : qui garde quoi ?
+2026-12-06 | alternly | Frais exceptionnels : comment décider avant d'acheter ?
+2026-12-06 | alternly | Un merci, ça change un échange.
+2026-12-06 | alternly | Message sec ? 4 façons de le reformuler
 2026-12-02 | stopsugar | Sugar craving at 4 PM? Give it 90 seconds.
 2026-12-02 | stopsugar | Day 5 without sugar? You're bored, not weak.
 2026-12-02 | stopsugar | Do this math: what does your sugar habit cost per month?
