@@ -301,11 +301,96 @@ def ad_day3(t, A):
     return img
 
 
+def ad_justone(t, A):
+    """P1 — pain: 'just one' becomes the whole pack. 17 s."""
+    img = Image.new('RGBA', (W, H), NIGHT + (255,))
+    if t < 6.2:
+        text_block(img, '"Just one."', 330, 120, (255, 255, 255), alpha=ease(seg(t, 0, .25)))
+        n = min(8, int(max(0, t - 0.8) / 0.55) + 1) if t > 0.8 else 0
+        layer = Image.new('RGBA', img.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        for i in range(n):
+            cx, cy = 250 + (i % 4) * 195, 760 + (i // 4) * 220
+            d.ellipse([cx - 80, cy - 80, cx + 80, cy + 80], fill=(196, 140, 84, 255))
+            for (ox, oy) in ((-30, -20), (25, -35), (10, 25), (-35, 35), (40, 20)):
+                d.ellipse([cx + ox - 11, cy + oy - 11, cx + ox + 11, cy + oy + 11], fill=(92, 56, 30, 255))
+        img.alpha_composite(layer)
+        if t > 4.6:
+            text_block(img, 'Then the whole pack.', 1300, 92, ORANGE, alpha=ease(seg(t, 4.6, 5.0)))
+        return img
+    if t < 10.0:
+        k = seg(t, 6.2, 6.7)
+        text_block(img, "It's not a willpower problem.", 560, 96, (255, 255, 255), max_w=900, alpha=ease(k))
+        text_block(img, 'Cravings come in waves. You just need a way to ride the wave.', 900, 62, (190, 180, 230), font=BOLD, max_w=880, alpha=ease(seg(t, 7.4, 7.9)))
+        return img
+    if t < 14.8:
+        text_block(img, 'Next time, tap', 260, 80, (255, 255, 255), alpha=ease(seg(t, 10.0, 10.4)))
+        pill(img, "I'M CRAVING!", W // 2, 380, ORANGE, size=72, alpha=ease(seg(t, 10.2, 10.6)))
+        paste_c(img, A['home_ph_small'], W / 2, 620 + 400 * (1 - ease(seg(t, 10.4, 11.2))))
+        return img
+    end_card(img, t - 14.8, 'Stop at one. For real this time.')
+    return img
+
+
+def soda_can(w, h, label_col=(200, 30, 45)):
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 30, w, h - 30], radius=40, fill=label_col + (255,))
+    d.rounded_rectangle([20, 0, w - 20, 60], radius=30, fill=(200, 200, 210, 255))
+    d.rounded_rectangle([20, h - 60, w - 20, h], radius=30, fill=(170, 170, 180, 255))
+    d.rectangle([0, h * .45, w, h * .55], fill=(255, 255, 255, 230))
+    return im
+
+
+def ad_scanner(t, A):
+    """B1 — scanner: the sugar you don't see. 16 s. Value: a 12 oz can of cola has ~39 g of sugar."""
+    img = grad(W, H, (245, 243, 255), (232, 240, 255)).convert('RGBA')
+    if t < 2.6:
+        text_block(img, 'How much sugar is in one can of soda?', 520, 100, INK, max_w=900, alpha=ease(seg(t, 0, .3)))
+        text_block(img, 'Guess before it shows.', 980, 60, PURPLE, font=BOLD, alpha=ease(seg(t, 1.0, 1.4)))
+        return img
+    if t < 8.2:
+        k = t - 2.6
+        can = soda_can(300, 560)
+        paste_c(img, can, W / 2, 620)
+        layer = Image.new('RGBA', img.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        fx0, fy0, fx1, fy1 = W / 2 - 280, 560, W / 2 + 280, 1240
+        L = 70
+        for (x, y, dx, dy) in ((fx0, fy0, 1, 1), (fx1, fy0, -1, 1), (fx0, fy1, 1, -1), (fx1, fy1, -1, -1)):
+            d.line([x, y, x + dx * L, y], fill=PINK + (255,), width=12)
+            d.line([x, y, x, y + dy * L], fill=PINK + (255,), width=12)
+        if k < 2.4:
+            yy = fy0 + (fy1 - fy0) * ((k % 1.2) / 1.2)
+            d.line([fx0 + 20, yy, fx1 - 20, yy], fill=PINK + (220,), width=8)
+        img.alpha_composite(layer)
+        text_block(img, 'Scanning…' if k < 2.4 else ' ', 340, 70, PURPLE, font=BOLD)
+        if k >= 2.4:
+            a = ease(seg(k, 2.4, 2.9))
+            card = Image.new('RGBA', (820, 430), (0, 0, 0, 0))
+            cd = ImageDraw.Draw(card)
+            cd.rounded_rectangle([0, 0, 819, 429], radius=50, fill=(255, 255, 255, 255), outline=PINK + (255,), width=6)
+            cd.text((60, 40), 'SUGAR', font=F(BLACK, 44), fill=(130, 125, 150, 255))
+            cd.text((60, 100), '≈ 39 g', font=F(BLACK, 150), fill=PINK + (255,))
+            cd.text((60, 300), '≈ 9 teaspoons', font=F(BLACK, 72), fill=ORANGE + (255,))
+            paste_c(img, card, W / 2, 1270 + 60 * (1 - a), alpha=a)
+        return img
+    if t < 13.8:
+        text_block(img, "Sugar hides where you don't look.", 300, 92, INK, max_w=900, alpha=ease(seg(t, 8.2, 8.6)))
+        text_block(img, 'Scan it before you drink it.', 560, 62, PURPLE, font=BOLD, alpha=ease(seg(t, 8.8, 9.2)))
+        paste_c(img, A['home_ph_small'], W / 2, 760 + 400 * (1 - ease(seg(t, 9.0, 9.8))))
+        return img
+    end_card(img, t - 13.8, 'See the sugar. Then decide.')
+    return img
+
+
 ADS = [
     ('D1-craving-9pm', ad_craving, 17.0, [0, 2.6, 6.0, 12.5, 14.8]),
     ('D2-streak', ad_streak, 16.0, [0, 8.5, 13.8]),
     ('C1-timeline', ad_timeline, 18.0, [0, 2.4, 5.4, 8.4, 11.4, 14.6, 15.8]),
     ('C2-day3', ad_day3, 16.0, [0, 5.2, 10.6, 13.6]),
+    ('P1-just-one', ad_justone, 17.0, [0, 4.6, 6.2, 10.0, 14.8]),
+    ('B1-scanner-soda', ad_scanner, 16.0, [0, 2.6, 5.0, 8.2, 13.8]),
 ]
 
 
