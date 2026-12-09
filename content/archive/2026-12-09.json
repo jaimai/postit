@@ -97,32 +97,6 @@
   "sound": "Sans musique, ou piano doux"
  },
  {
-  "id": "brutal-2026-12-09-s1",
-  "app": "brutal",
-  "batch": "2026-12-09",
-  "day": "2026-12-11",
-  "format": "carousel",
-  "media": [
-   "media/brutal/2026-12-09-s1/01.jpg",
-   "media/brutal/2026-12-09-s1/02.jpg",
-   "media/brutal/2026-12-09-s1/03.jpg",
-   "media/brutal/2026-12-09-s1/04.jpg",
-   "media/brutal/2026-12-09-s1/05.jpg",
-   "media/brutal/2026-12-09-s1/06.jpg"
-  ],
-  "hook": "Friday. You have 3 days to fix the week you wasted.",
-  "caption": "Be honest: what excuse did you use most this week? Mine was \"I'm too tired.\" Tell me yours below.\n\nWhich excuse did you use this week?",
-  "hashtags": [
-   "#brutalmotivation",
-   "#motivation",
-   "#discipline",
-   "#nomoreexcuses",
-   "#mindset",
-   "#selfimprovement"
-  ],
-  "sound": "Dark cinematic phonk, low volume"
- },
- {
   "id": "stressless-2026-12-09-s1",
   "app": "stressless",
   "batch": "2026-12-09",
@@ -225,5 +199,31 @@
    "#calm"
   ],
   "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "brutal-2026-12-09-s1",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-09-s1/01.jpg",
+   "media/brutal/2026-12-09-s1/02.jpg",
+   "media/brutal/2026-12-09-s1/03.jpg",
+   "media/brutal/2026-12-09-s1/04.jpg",
+   "media/brutal/2026-12-09-s1/05.jpg",
+   "media/brutal/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Friday. You have 3 days to fix the week you wasted.",
+  "caption": "Be honest: what excuse did you use most this week? Mine was \"I'm too tired.\" Tell me yours below.\n\nWhich excuse did you use this week?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Dark cinematic phonk, low volume"
  }
 ]
