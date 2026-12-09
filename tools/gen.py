@@ -509,6 +509,7 @@ def carousel(post, out_dir):
 
 # ---------------------------------------------------------------- slideshows (TikTok photo mode)
 PHOTOS = os.path.join(os.path.dirname(HERE), 'content', 'photos')
+SCREENS = os.path.join(os.path.dirname(HERE), 'content', 'screens')  # real app screens in a phone frame (tools/make_screens.py)
 SLIDE_FONT = {'brutal': ('Archivo-ExtraBold.ttf', 74), 'stopsugar': ('Poppins_800ExtraBold.ttf', 70),
               'stressless': ('BricolageGrotesque_700Bold.ttf', 70), 'alternly': ('instrument-sans-latin-600-normal.ttf', 66)}
 
@@ -532,9 +533,15 @@ def slideshow(post, out_dir):
     for i, sl in enumerate(slides):
         text = sl[0]
         photo = sl[1] if len(sl) > 1 and sl[1] else None
+        screen = sl[2] if len(sl) > 2 and sl[2] else None  # "<app>/<name>": the app's real screen, shown under the text
+        if screen and not os.path.exists(os.path.join(SCREENS, screen + '.png')):
+            raise SystemExit(f'screen not found: {screen} (see content/screens/)')
         if photo and os.path.exists(os.path.join(PHOTOS, photo)):
-            img = cover(Image.open(os.path.join(PHOTOS, photo)).convert('RGB'), w, h).convert('RGBA')
-            shade = Image.new('RGBA', (w, h), (0, 0, 0, 70))
+            img = cover(Image.open(os.path.join(PHOTOS, photo)).convert('RGB'), w, h)
+            if screen:
+                img = img.filter(ImageFilter.GaussianBlur(18))
+            img = img.convert('RGBA')
+            shade = Image.new('RGBA', (w, h), (0, 0, 0, 110 if screen else 70))
             img.alpha_composite(shade)
         elif app == 'stressless':
             img = sl_bg(4.0, w, h, (0, SAFE, w, h - SAFE), 'video', i, n)
@@ -543,18 +550,34 @@ def slideshow(post, out_dir):
         d = ImageDraw.Draw(img)
         sz = size if i == 0 else int(size * 0.82)
         f = fnt(fname, sz)
-        words, lines, cur = text.split(), [], ''
-        for wd in words:
-            t = (cur + ' ' + wd).strip()
-            if d.textlength(t, font=f) <= w - 180:
-                cur = t
-            else:
-                lines.append(cur); cur = wd
-        if cur:
-            lines.append(cur)
+        lines = []
+        for para in text.split('\n'):  # explicit line breaks in the spec are kept
+            cur = ''
+            for wd in para.split():
+                t = (cur + ' ' + wd).strip()
+                if d.textlength(t, font=f) <= w - 180:
+                    cur = t
+                else:
+                    lines.append(cur); cur = wd
+            if cur:
+                lines.append(cur)
         lh = int(sz * 1.18)
-        y = (h - lh * len(lines)) // 2 - (60 if i == 0 else 0)
-        y = max(SAFE + 20, y)
+        if screen:  # text at the top of the safe zone, the phone below it
+            y = SAFE + 30
+            ph = Image.open(os.path.join(SCREENS, screen + '.png')).convert('RGBA')
+            top = y + lh * len(lines) + 50
+            avail = h - SAFE + 120 - top  # the phone may run a little into the bottom margin: only the UI chrome goes there
+            r = min(avail / ph.height, 760 / ph.width)
+            ph = ph.resize((int(ph.width * r), int(ph.height * r)), Image.LANCZOS)
+            sh = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+            px = (w - ph.width) // 2
+            sh.paste((0, 0, 0, 120), (px + 10, top + 24, px + ph.width + 10, top + ph.height + 24), ph.split()[3])
+            img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22)))
+            img.alpha_composite(ph, (px, top))
+            d = ImageDraw.Draw(img)
+        else:
+            y = (h - lh * len(lines)) // 2 - (60 if i == 0 else 0)
+            y = max(SAFE + 20, y)
         for ln in lines:
             tw = d.textlength(ln, font=f)
             d.text(((w - tw) / 2, y), ln, font=f, fill=(255, 255, 255), stroke_width=max(4, sz // 12), stroke_fill=(0, 0, 0))

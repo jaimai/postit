@@ -1,31 +1,5 @@
 [
  {
-  "id": "brutal-2026-12-09-s1",
-  "app": "brutal",
-  "batch": "2026-12-09",
-  "day": "2026-12-11",
-  "format": "carousel",
-  "media": [
-   "media/brutal/2026-12-09-s1/01.jpg",
-   "media/brutal/2026-12-09-s1/02.jpg",
-   "media/brutal/2026-12-09-s1/03.jpg",
-   "media/brutal/2026-12-09-s1/04.jpg",
-   "media/brutal/2026-12-09-s1/05.jpg",
-   "media/brutal/2026-12-09-s1/06.jpg"
-  ],
-  "hook": "Friday. You have 3 days to fix the week you wasted.",
-  "caption": "Be honest: what excuse did you use most this week? Mine was \"I'm too tired.\" Tell me yours below.\n\nWhich excuse did you use this week?",
-  "hashtags": [
-   "#brutalmotivation",
-   "#motivation",
-   "#discipline",
-   "#nomoreexcuses",
-   "#mindset",
-   "#selfimprovement"
-  ],
-  "sound": "Dark cinematic phonk, low volume"
- },
- {
   "id": "brutal-2026-12-09-v1",
   "app": "brutal",
   "batch": "2026-12-09",
@@ -48,58 +22,6 @@
   "poster": "media/brutal/2026-12-09-v1/poster.jpg"
  },
  {
-  "id": "brutal-2026-12-09-s2",
-  "app": "brutal",
-  "batch": "2026-12-09",
-  "day": "2026-12-13",
-  "format": "carousel",
-  "media": [
-   "media/brutal/2026-12-09-s2/01.jpg",
-   "media/brutal/2026-12-09-s2/02.jpg",
-   "media/brutal/2026-12-09-s2/03.jpg",
-   "media/brutal/2026-12-09-s2/04.jpg",
-   "media/brutal/2026-12-09-s2/05.jpg",
-   "media/brutal/2026-12-09-s2/06.jpg"
-  ],
-  "hook": "5 things that feel like progress but aren't",
-  "caption": "Number 2 is mine. Save this for the next time you catch yourself.\n\nWhich one hit you?",
-  "hashtags": [
-   "#brutalmotivation",
-   "#motivation",
-   "#discipline",
-   "#nomoreexcuses",
-   "#mindset",
-   "#selfimprovement"
-  ],
-  "sound": "Dark ambient, trending slow beat"
- },
- {
-  "id": "stressless-2026-12-09-s1",
-  "app": "stressless",
-  "batch": "2026-12-09",
-  "day": "2026-12-11",
-  "format": "carousel",
-  "media": [
-   "media/stressless/2026-12-09-s1/01.jpg",
-   "media/stressless/2026-12-09-s1/02.jpg",
-   "media/stressless/2026-12-09-s1/03.jpg",
-   "media/stressless/2026-12-09-s1/04.jpg",
-   "media/stressless/2026-12-09-s1/05.jpg",
-   "media/stressless/2026-12-09-s1/06.jpg"
-  ],
-  "hook": "Your stress is not a personality. It's weather.",
-  "caption": "Stress builds, peaks and passes, like weather. A 2-minute reset with Sora in StressLess is one way to ride it out. The 7 → 4 is an example, your numbers will differ. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat's the stress weather where you are today?",
-  "hashtags": [
-   "#stressless",
-   "#stressrelief",
-   "#breathwork",
-   "#cyclicsigh",
-   "#mentalhealthawareness",
-   "#calm"
-  ],
-  "sound": "Soft lo-fi, gentle piano"
- },
- {
   "id": "stressless-2026-12-09-v1",
   "app": "stressless",
   "batch": "2026-12-09",
@@ -120,58 +42,6 @@
   ],
   "sound": "Calm ambient pad, rain",
   "poster": "media/stressless/2026-12-09-v1/poster.jpg"
- },
- {
-  "id": "stressless-2026-12-09-s2",
-  "app": "stressless",
-  "batch": "2026-12-09",
-  "day": "2026-12-13",
-  "format": "carousel",
-  "media": [
-   "media/stressless/2026-12-09-s2/01.jpg",
-   "media/stressless/2026-12-09-s2/02.jpg",
-   "media/stressless/2026-12-09-s2/03.jpg",
-   "media/stressless/2026-12-09-s2/04.jpg",
-   "media/stressless/2026-12-09-s2/05.jpg",
-   "media/stressless/2026-12-09-s2/06.jpg"
-  ],
-  "hook": "5 places to reset where no one will notice",
-  "caption": "Tiny resets for the train, the balcony, the park, the bed. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhich one is yours?",
-  "hashtags": [
-   "#stressless",
-   "#stressrelief",
-   "#breathwork",
-   "#cyclicsigh",
-   "#mentalhealthawareness",
-   "#calm"
-  ],
-  "sound": "Soft lo-fi, gentle piano"
- },
- {
-  "id": "alternly-2026-12-09-s1",
-  "app": "alternly",
-  "batch": "2026-12-09",
-  "day": "2026-12-11",
-  "format": "carousel",
-  "media": [
-   "media/alternly/2026-12-09-s1/01.jpg",
-   "media/alternly/2026-12-09-s1/02.jpg",
-   "media/alternly/2026-12-09-s1/03.jpg",
-   "media/alternly/2026-12-09-s1/04.jpg",
-   "media/alternly/2026-12-09-s1/05.jpg",
-   "media/alternly/2026-12-09-s1/06.jpg"
-  ],
-  "hook": "Le dimanche soir, ton enfant change de maison. Voici 3 gestes qui l'aident.",
-  "caption": "Prévenir de l'heure du retour, partager un calendrier que les deux parents voient, garder un petit rituel : la prévisibilité rassure les enfants. Alternly aide à organiser la garde alternée.\n\nEt chez vous, quel geste facilite le retour ?",
-  "hashtags": [
-   "#coparentalite",
-   "#parentsseparés",
-   "#gardealternee",
-   "#parentalite",
-   "#enfants",
-   "#alternly"
-  ],
-  "sound": "Sans musique, ou piano doux"
  },
  {
   "id": "alternly-2026-12-09-c1",
@@ -201,6 +71,84 @@
   "sound": "Sans musique"
  },
  {
+  "id": "alternly-2026-12-09-s1",
+  "app": "alternly",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-09-s1/01.jpg",
+   "media/alternly/2026-12-09-s1/02.jpg",
+   "media/alternly/2026-12-09-s1/03.jpg",
+   "media/alternly/2026-12-09-s1/04.jpg",
+   "media/alternly/2026-12-09-s1/05.jpg",
+   "media/alternly/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Le dimanche soir, ton enfant change de maison. Voici 3 gestes qui l'aident.",
+  "caption": "Prévenir de l'heure du retour, partager un calendrier que les deux parents voient, garder un petit rituel : la prévisibilité rassure les enfants. Alternly aide à organiser la garde alternée.\n\nEt chez vous, quel geste facilite le retour ?",
+  "hashtags": [
+   "#coparentalite",
+   "#parentsseparés",
+   "#gardealternee",
+   "#parentalite",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "brutal-2026-12-09-s1",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-09-s1/01.jpg",
+   "media/brutal/2026-12-09-s1/02.jpg",
+   "media/brutal/2026-12-09-s1/03.jpg",
+   "media/brutal/2026-12-09-s1/04.jpg",
+   "media/brutal/2026-12-09-s1/05.jpg",
+   "media/brutal/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Friday. You have 3 days to fix the week you wasted.",
+  "caption": "Be honest: what excuse did you use most this week? Mine was \"I'm too tired.\" Tell me yours below.\n\nWhich excuse did you use this week?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Dark cinematic phonk, low volume"
+ },
+ {
+  "id": "stressless-2026-12-09-s1",
+  "app": "stressless",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-09-s1/01.jpg",
+   "media/stressless/2026-12-09-s1/02.jpg",
+   "media/stressless/2026-12-09-s1/03.jpg",
+   "media/stressless/2026-12-09-s1/04.jpg",
+   "media/stressless/2026-12-09-s1/05.jpg",
+   "media/stressless/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Your stress is not a personality. It's weather.",
+  "caption": "Stress builds, peaks and passes, like weather. A 2-minute reset with Sora in StressLess is one way to ride it out. The 7 → 4 is an example, your numbers will differ. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat's the stress weather where you are today?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mentalhealthawareness",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
   "id": "alternly-2026-12-09-s2",
   "app": "alternly",
   "batch": "2026-12-09",
@@ -225,5 +173,57 @@
    "#alternly"
   ],
   "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "brutal-2026-12-09-s2",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-09-s2/01.jpg",
+   "media/brutal/2026-12-09-s2/02.jpg",
+   "media/brutal/2026-12-09-s2/03.jpg",
+   "media/brutal/2026-12-09-s2/04.jpg",
+   "media/brutal/2026-12-09-s2/05.jpg",
+   "media/brutal/2026-12-09-s2/06.jpg"
+  ],
+  "hook": "5 things that feel like progress but aren't",
+  "caption": "Number 2 is mine. Save this for the next time you catch yourself.\n\nWhich one hit you?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Dark ambient, trending slow beat"
+ },
+ {
+  "id": "stressless-2026-12-09-s2",
+  "app": "stressless",
+  "batch": "2026-12-09",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-09-s2/01.jpg",
+   "media/stressless/2026-12-09-s2/02.jpg",
+   "media/stressless/2026-12-09-s2/03.jpg",
+   "media/stressless/2026-12-09-s2/04.jpg",
+   "media/stressless/2026-12-09-s2/05.jpg",
+   "media/stressless/2026-12-09-s2/06.jpg"
+  ],
+  "hook": "5 places to reset where no one will notice",
+  "caption": "Tiny resets for the train, the balcony, the park, the bed. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhich one is yours?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mentalhealthawareness",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
  }
 ]
