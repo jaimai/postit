@@ -1,0 +1,229 @@
+[
+ {
+  "id": "brutal-2026-12-09-s1",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-09-s1/01.jpg",
+   "media/brutal/2026-12-09-s1/02.jpg",
+   "media/brutal/2026-12-09-s1/03.jpg",
+   "media/brutal/2026-12-09-s1/04.jpg",
+   "media/brutal/2026-12-09-s1/05.jpg",
+   "media/brutal/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Friday. You have 3 days to fix the week you wasted.",
+  "caption": "Be honest: what excuse did you use most this week? Mine was \"I'm too tired.\" Tell me yours below.\n\nWhich excuse did you use this week?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Dark cinematic phonk, low volume"
+ },
+ {
+  "id": "brutal-2026-12-09-v1",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-12",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-12-09-v1/video.mp4"
+  ],
+  "hook": "WARNING: you said \"after the holidays\".",
+  "caption": "The holidays don't start your habits. You do. One thing today, not in January.\n\nWhat's the one thing you're doing today?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Tense minimal bass / trending motivational sound",
+  "poster": "media/brutal/2026-12-09-v1/poster.jpg"
+ },
+ {
+  "id": "brutal-2026-12-09-s2",
+  "app": "brutal",
+  "batch": "2026-12-09",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-09-s2/01.jpg",
+   "media/brutal/2026-12-09-s2/02.jpg",
+   "media/brutal/2026-12-09-s2/03.jpg",
+   "media/brutal/2026-12-09-s2/04.jpg",
+   "media/brutal/2026-12-09-s2/05.jpg",
+   "media/brutal/2026-12-09-s2/06.jpg"
+  ],
+  "hook": "5 things that feel like progress but aren't",
+  "caption": "Number 2 is mine. Save this for the next time you catch yourself.\n\nWhich one hit you?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Dark ambient, trending slow beat"
+ },
+ {
+  "id": "stressless-2026-12-09-s1",
+  "app": "stressless",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-09-s1/01.jpg",
+   "media/stressless/2026-12-09-s1/02.jpg",
+   "media/stressless/2026-12-09-s1/03.jpg",
+   "media/stressless/2026-12-09-s1/04.jpg",
+   "media/stressless/2026-12-09-s1/05.jpg",
+   "media/stressless/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Your stress is not a personality. It's weather.",
+  "caption": "Stress builds, peaks and passes, like weather. A 2-minute reset with Sora in StressLess is one way to ride it out. The 7 → 4 is an example, your numbers will differ. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat's the stress weather where you are today?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mentalhealthawareness",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "stressless-2026-12-09-v1",
+  "app": "stressless",
+  "batch": "2026-12-09",
+  "day": "2026-12-12",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-12-09-v1/video.mp4"
+  ],
+  "hook": "Breathe with me for 30 seconds.",
+  "caption": "In through the nose, a little extra at the top, then a long slow exhale. Do it with the sky above. StressLess helps you manage stress. It doesn't replace medical advice.\n\nDid your shoulders come down?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mentalhealthawareness",
+   "#calm"
+  ],
+  "sound": "Calm ambient pad, rain",
+  "poster": "media/stressless/2026-12-09-v1/poster.jpg"
+ },
+ {
+  "id": "stressless-2026-12-09-s2",
+  "app": "stressless",
+  "batch": "2026-12-09",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-09-s2/01.jpg",
+   "media/stressless/2026-12-09-s2/02.jpg",
+   "media/stressless/2026-12-09-s2/03.jpg",
+   "media/stressless/2026-12-09-s2/04.jpg",
+   "media/stressless/2026-12-09-s2/05.jpg",
+   "media/stressless/2026-12-09-s2/06.jpg"
+  ],
+  "hook": "5 places to reset where no one will notice",
+  "caption": "Tiny resets for the train, the balcony, the park, the bed. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhich one is yours?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mentalhealthawareness",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "alternly-2026-12-09-s1",
+  "app": "alternly",
+  "batch": "2026-12-09",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-09-s1/01.jpg",
+   "media/alternly/2026-12-09-s1/02.jpg",
+   "media/alternly/2026-12-09-s1/03.jpg",
+   "media/alternly/2026-12-09-s1/04.jpg",
+   "media/alternly/2026-12-09-s1/05.jpg",
+   "media/alternly/2026-12-09-s1/06.jpg"
+  ],
+  "hook": "Le dimanche soir, ton enfant change de maison. Voici 3 gestes qui l'aident.",
+  "caption": "Prévenir de l'heure du retour, partager un calendrier que les deux parents voient, garder un petit rituel : la prévisibilité rassure les enfants. Alternly aide à organiser la garde alternée.\n\nEt chez vous, quel geste facilite le retour ?",
+  "hashtags": [
+   "#coparentalite",
+   "#parentsseparés",
+   "#gardealternee",
+   "#parentalite",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "alternly-2026-12-09-c1",
+  "app": "alternly",
+  "batch": "2026-12-09",
+  "day": "2026-12-12",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-09-c1/01.png",
+   "media/alternly/2026-12-09-c1/02.png",
+   "media/alternly/2026-12-09-c1/03.png",
+   "media/alternly/2026-12-09-c1/04.png",
+   "media/alternly/2026-12-09-c1/05.png",
+   "media/alternly/2026-12-09-c1/06.png",
+   "media/alternly/2026-12-09-c1/07.png"
+  ],
+  "hook": "Un message utile à l'autre parent tient en 3 lignes",
+  "caption": "Le fait, la date limite, la demande : sans reproche, sans ironie. Alternly garde les échanges calmes et centrés sur les enfants. Pour toute question juridique, voyez un avocat ou un médiateur.\n\nQuel message vous a déjà évité une dispute ?",
+  "hashtags": [
+   "#coparentalite",
+   "#parentsseparés",
+   "#gardealternee",
+   "#parentalite",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Sans musique"
+ },
+ {
+  "id": "alternly-2026-12-09-s2",
+  "app": "alternly",
+  "batch": "2026-12-09",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-09-s2/01.jpg",
+   "media/alternly/2026-12-09-s2/02.jpg",
+   "media/alternly/2026-12-09-s2/03.jpg",
+   "media/alternly/2026-12-09-s2/04.jpg",
+   "media/alternly/2026-12-09-s2/05.jpg",
+   "media/alternly/2026-12-09-s2/06.jpg"
+  ],
+  "hook": "Vacances de Noël : 4 questions à régler avant le 15 décembre",
+  "caption": "Qui a les enfants le 24 et le 25, les dates visibles des deux parents, qui avance les frais, qui prévient l'enfant : mieux vaut en parler tôt. Alternly centralise calendrier et dépenses partagées. Pour un désaccord de fond, un médiateur peut aider.\n\nQuelle question vous prend le plus de temps ?",
+  "hashtags": [
+   "#coparentalite",
+   "#parentsseparés",
+   "#gardealternee",
+   "#parentalite",
+   "#enfants",
+   "#alternly"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ }
+]

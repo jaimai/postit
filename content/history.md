@@ -2,6 +2,15 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-09 | brutal | Friday. You have 3 days to fix the week you wasted.
+2026-12-09 | brutal | WARNING: you said "after the holidays".
+2026-12-09 | brutal | 5 things that feel like progress but aren't
+2026-12-09 | stressless | Your stress is not a personality. It's weather.
+2026-12-09 | stressless | Breathe with me for 30 seconds.
+2026-12-09 | stressless | 5 places to reset where no one will notice
+2026-12-09 | alternly | Le dimanche soir, ton enfant change de maison. Voici 3 gestes qui l'aident.
+2026-12-09 | alternly | Un message utile à l'autre parent tient en 3 lignes
+2026-12-09 | alternly | Vacances de Noël : 4 questions à régler avant le 15 décembre
 2026-12-06 | stopsugar | Holiday cookie tin on the counter? Try this first.
 2026-12-06 | stopsugar | Holiday party sugar plan: 5 moves
 2026-12-06 | stopsugar | Day 14 without sugar? Here's what nobody mentions.
