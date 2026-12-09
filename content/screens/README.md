@@ -15,6 +15,13 @@ Régénérer après de nouvelles captures : `python3 tools/make_screens.py <doss
 ## brutal (anglais)
 - quote-dark — citation sur fond noir (« While you cry about money… »)
 - quote-orange — citation sur fond orange (« Your diet is 90% denial… »)
+- roast-me — « Roast Me » : décris ta situation, « pick your crime » (idéal pour « the app that roasts me »)
+- feed-goal — choix de l'objectif (lose weight, procrastination, business…) et du ton (sarcastic, dry, brutal)
+- feed-explore — catégories (money, fitness, learning, excuses)
+- my-words — écrire ses propres « truth bombs »
+- profile — profil : série de jours, citations gardées, thèmes (montre le prénom « TOM » et l'abonnement : à éviter en slide 3)
+- notifications — 3 citations par jour 09:00–21:00 et widget d'écran d'accueil
+- widget — le widget Brutal sur l'écran d'accueil (le reste de l'écran est flouté)
 
 ## alternly (français)
 - accueil — « Kido est chez vous », 7 prochains jours

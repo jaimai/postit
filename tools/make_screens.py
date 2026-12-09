@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw
 HOME = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~')
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content', 'screens')
 SL = 'stresslessv2/docs/store/screenshots/apple-6.9-design/en/%02d.png'
+SRC = os.path.join(OUT, 'src')  # captures sent by Thomas, kept in the repo (private parts already blurred)
 AL = 'alternly/mobile/store/screenshots/iphone-6.9/%02d.png'
 SOURCES = {
     'stressless': [(SL % 1, 'breathe', (202, 647, 1119, 2757)), (SL % 2, 'checkin', (202, 647, 1119, 2757)),
@@ -14,7 +15,9 @@ SOURCES = {
     'alternly': [(AL % 1, 'accueil', (132, 545, 1164, 2740)), (AL % 2, 'calendrier', (132, 545, 1164, 2740)),
                  (AL % 3, 'echange', (132, 545, 1164, 2740)), (AL % 4, 'depenses', (132, 545, 1164, 2740)),
                  (AL % 5, 'reglages', (132, 545, 1164, 2740))],
-    'brutal': [('insultme/screenshot/IMG_4526.PNG', 'quote-dark', None), ('insultme/screenshot/IMG_4527.PNG', 'quote-orange', None)],
+    'brutal': [('insultme/screenshot/IMG_4526.PNG', 'quote-dark', None), ('insultme/screenshot/IMG_4527.PNG', 'quote-orange', None)]
+              + [(os.path.join(SRC, 'brutal', n + '.jpg'), n, None) for n in
+                 ('roast-me', 'feed-goal', 'feed-explore', 'my-words', 'profile', 'notifications', 'widget')],
 }
 
 
