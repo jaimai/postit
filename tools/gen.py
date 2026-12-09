@@ -5,6 +5,10 @@ usage: python3 tools/gen.py <out_dir> <spec.json>
 Spec entries (see CLAUDE.md):
   video    {"dir", "app", "type": "video", "beats": [[text, seconds, "line", label?], ...], "stress": [from, to]?}
   carousel {"dir", "app", "type": "carousel", "slides": [[title, subtitle, label?], ...], "stress": [from, to]?}
+  slideshow {"dir", "app", "type": "slideshow", "slides": [[text, photo?], ...]}
+            TikTok photo-mode slideshow, 1080x1920, native look (photo + outlined text, no brand frame).
+            photo = path relative to content/photos/ (e.g. "brutal/gym-dawn-01.jpg"); without it the
+            app's own background is used. 6 slides by default (up to 9).
 
 Text markup: *word* = italic accent (Alternly, StressLess). In a subtitle, "A|B" = small line A over main line B (Brutal).
 Four identities: brutal (warning label), stopsugar (blue / orange cards), stressless (weather sky + Sora),
@@ -503,6 +507,64 @@ def carousel(post, out_dir):
     return paths
 
 
+# ---------------------------------------------------------------- slideshows (TikTok photo mode)
+PHOTOS = os.path.join(os.path.dirname(HERE), 'content', 'photos')
+SLIDE_FONT = {'brutal': ('Archivo-ExtraBold.ttf', 74), 'stopsugar': ('Poppins_800ExtraBold.ttf', 70),
+              'stressless': ('BricolageGrotesque_700Bold.ttf', 70), 'alternly': ('instrument-sans-latin-600-normal.ttf', 66)}
+
+
+def cover(img, w, h):
+    r = max(w / img.width, h / img.height)
+    img = img.resize((int(img.width * r) + 1, int(img.height * r) + 1), Image.LANCZOS)
+    x, y = (img.width - w) // 2, (img.height - h) // 2
+    return img.crop((x, y, x + w, y + h))
+
+
+def slideshow(post, out_dir):
+    """Native-looking slides: full-bleed photo, white outlined text centred in the safe zone."""
+    app = post['app']
+    slides = post['slides']
+    n = len(slides)
+    os.makedirs(out_dir, exist_ok=True)
+    w, h = 1080, 1920
+    fname, size = SLIDE_FONT.get(app, SLIDE_FONT['brutal'])
+    paths = []
+    for i, sl in enumerate(slides):
+        text = sl[0]
+        photo = sl[1] if len(sl) > 1 and sl[1] else None
+        if photo and os.path.exists(os.path.join(PHOTOS, photo)):
+            img = cover(Image.open(os.path.join(PHOTOS, photo)).convert('RGB'), w, h).convert('RGBA')
+            shade = Image.new('RGBA', (w, h), (0, 0, 0, 70))
+            img.alpha_composite(shade)
+        elif app == 'stressless':
+            img = sl_bg(4.0, w, h, (0, SAFE, w, h - SAFE), 'video', i, n)
+        else:  # no photo yet: plain deep brand colour, so the white text stays readable
+            img = Image.new('RGBA', (w, h), {'brutal': INK, 'stopsugar': SS_INK, 'alternly': AL_PINE}[app] + (255,))
+        d = ImageDraw.Draw(img)
+        sz = size if i == 0 else int(size * 0.82)
+        f = fnt(fname, sz)
+        words, lines, cur = text.split(), [], ''
+        for wd in words:
+            t = (cur + ' ' + wd).strip()
+            if d.textlength(t, font=f) <= w - 180:
+                cur = t
+            else:
+                lines.append(cur); cur = wd
+        if cur:
+            lines.append(cur)
+        lh = int(sz * 1.18)
+        y = (h - lh * len(lines)) // 2 - (60 if i == 0 else 0)
+        y = max(SAFE + 20, y)
+        for ln in lines:
+            tw = d.textlength(ln, font=f)
+            d.text(((w - tw) / 2, y), ln, font=f, fill=(255, 255, 255), stroke_width=max(4, sz // 12), stroke_fill=(0, 0, 0))
+            y += lh
+        p = os.path.join(out_dir, f'{i + 1:02d}.jpg')
+        img.convert('RGB').save(p, quality=90)
+        paths.append(p)
+    return paths
+
+
 # ---------------------------------------------------------------- videos
 def video(post, out):
     app = post['app']
@@ -675,6 +737,9 @@ if __name__ == '__main__':
                                 '-frames:v', '1', '-vf', 'scale=360:-1', f'/tmp/check_{safe}_{j}.png'])
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '0', '-i', os.path.join(d, 'video.mp4'),
                             '-frames:v', '1', '-vf', 'scale=540:-1', os.path.join(d, 'poster.jpg')])
+        elif post['type'] == 'slideshow':
+            for j, p in enumerate(slideshow(post, d)):
+                Image.open(p).resize((360, 640)).save(f'/tmp/check_{safe}_{j}.png')
         else:
             for j, p in enumerate(carousel(post, d)):
                 Image.open(p).resize((360, 450)).save(f'/tmp/check_{safe}_{j}.png')
