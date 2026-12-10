@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a production call sheet, quick and practical, used on a phone between two things.
+   IDEA: a stack of index cards on a desk, one per post, ticked off once posted.
+   PICTURE: each card's media at full width (video or swipeable carousel) is the picture.
+   COLOUR and TYPE: paper white, ink, one signal orange for actions; app chips in each app's colour. Archivo.
+   LAYOUT: one column up to 560px, sticky filter row, cards stacked by suggested day. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#141312);--card:light-dark(#ffffff,#1e1d1b);--ink:light-dark(#151412,#f1eee8);--sub:light-dark(#5f5a52,#b3ada3);--line:light-dark(#e2ddd4,#34312d);--act:light-dark(#d9480f,#ff7a3d);--actInk:light-dark(#ffffff,#151412);--ok:light-dark(#2f7d32,#7ccf80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:20px 14px 60px}
+h1{font-size:34px;line-height:1.05;margin:4px 0 4px;font-weight:800}
+.lead{color:var(--sub);margin:0 0 14px;font-size:15px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line)}
+.pill{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hide{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:14px;color:var(--sub)}
+.hide input{width:20px;height:20px}
+.count{font-size:14px;color:var(--sub);margin:14px 2px 8px}
+h2{font-size:15px;font-weight:700;color:var(--sub);margin:22px 2px 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:16px}
+.card.done{opacity:.55}
+.head{display:flex;gap:8px;align-items:center;padding:12px 14px}
+.chip{font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;color:#fff}
+.chip.stopsugar{background:#7e22ce}.chip.stressless{background:#2563a8}.chip.alternly{background:#0f766e}.chip.brutal{background:#0c0c0c;color:#efeae0;box-shadow:inset 0 0 0 2px #ff3d17}
+.fmt{font-size:13px;color:var(--sub)}
+.media{background:#000}
+.media video{display:block;width:100%;max-height:70vh;background:#000}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0}
+.strip img{flex:0 0 100%;width:100%;scroll-snap-align:center;display:block}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;font-size:13px;color:var(--sub)}
+.nav button{min-width:44px;min-height:36px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font-size:16px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.hook{font-weight:800;font-size:18px;line-height:1.25;margin:0}
+.cap{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.sound{font-size:13px;color:var(--sub)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1 1 140px;min-height:46px;border-radius:12px;border:0;font:700 15px Archivo,sans-serif;cursor:pointer;background:var(--act);color:var(--actInk)}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,.pill:focus-visible,.nav button:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.posted{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;min-height:44px}
+.posted input{width:22px;height:22px;accent-color:var(--ok)}
+.msg{font-size:13px;color:var(--sub);min-height:18px}
+.empty{padding:30px 10px;text-align:center;color:var(--sub)}
+</style>
+</head>
+<body>
+<main>
+<h1>À poster</h1>
+<p class="lead">Enregistre le média, copie la légende, poste, puis coche. Les nouveaux lots arrivent le dimanche et le mercredi.</p>
+<div class="bar" role="toolbar" aria-label="Filtres">
+<button class="pill" data-app="all" aria-pressed="true">Toutes</button>
+<button class="pill" data-app="stopsugar" aria-pressed="false">Stop Sugar</button>
+<button class="pill" data-app="brutal" aria-pressed="false">Brutal</button>
+<button class="pill" data-app="stressless" aria-pressed="false">StressLess</button>
+<button class="pill" data-app="alternly" aria-pressed="false">Alternly</button>
+<label class="hide"><input type="checkbox" id="hideDone" checked> Masquer postés</label>
+</div>
+<p class="count" id="count"></p>
+<div id="list"></div>
+</main>
+<script>
+{
+const APPS={stopsugar:'Stop Sugar',brutal:'Brutal Motivation',stressless:'StressLess',alternly:'Alternly'};
+const FMT={video:'Vidéo',carousel:'Carrousel',image:'Image'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let posts=[],app='all',done={};
+try{done=JSON.parse(localStorage.getItem('posted')||'{}')}catch(e){done={}}
+const saveDone=()=>{try{localStorage.setItem('posted',JSON.stringify(done))}catch(e){}};
+const dayLabel=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}catch(e){return d}};
+const okPath=p=>typeof p==='string'&&/^media\/[A-Za-z0-9_\/.-]+$/.test(p)&&!p.includes('..');
+function render(){
+  const hide=document.getElementById('hideDone').checked;
+  const shown=posts.filter(p=>(app==='all'||p.app===app)&&!(hide&&done[p.id]));
+  const left=posts.filter(p=>(app==='all'||p.app===app)&&!done[p.id]).length;
+  document.getElementById('count').textContent=left+' post'+(left>1?'s':'')+' à publier';
+  const list=document.getElementById('list');
+  if(!shown.length){list.innerHTML='<p class="empty">Rien à poster ici pour l’instant.</p>';return}
+  const days=[...new Set(shown.map(p=>p.day))].sort();
+  list.innerHTML=days.map(d=>'<h2>'+esc(dayLabel(d))+'</h2>'+shown.filter(p=>p.day===d).map(card).join('')).join('');
+}
+function card(p){
+  const media=(p.media||[]).filter(okPath);
+  let m='';
+  if(p.format==='video'&&media[0]){m='<div class="media"><video controls playsinline preload="metadata" src="'+esc(media[0])+'"'+(okPath(p.poster)?' poster="'+esc(p.poster)+'"':'')+'></video></div>'}
+  else if(media.length){m='<div class="media"><div class="strip" data-strip>'+media.map((u,i)=>'<img loading="lazy" src="'+esc(u)+'" alt="Slide '+(i+1)+'">').join('')+'</div></div>'+(media.length>1?'<div class="nav"><button data-prev aria-label="Slide précédente">‹</button><span>'+media.length+' slides, glisse</span><button data-next aria-label="Slide suivante">›</button></div>':'')}
+  const tags=(p.hashtags||[]).join(' ');
+  const isDone=!!done[p.id];
+  return '<article class="card'+(isDone?' done':'')+'" data-id="'+esc(p.id)+'">'+
+   '<div class="head"><span class="chip '+(p.app==='brutal'?'brutal':'stopsugar')+'">'+esc(APPS[p.app]||p.app)+'</span><span class="fmt">'+esc(FMT[p.format]||p.format)+'</span></div>'+m+
+   '<div class="body"><p class="hook">'+esc(p.hook)+'</p><div class="cap">'+esc(p.caption)+(tags?'\n\n'+esc(tags):'')+'</div>'+
+   (p.sound?'<div class="sound">Son suggéré : '+esc(p.sound)+'</div>':'')+
+   '<div class="acts"><button class="btn" data-save>'+(media.length>1?'Enregistrer / partager les '+media.length+' slides':'Enregistrer / partager')+'</button><button class="btn sec" data-copy>Copier la légende</button></div>'+
+   '<div class="msg" aria-live="polite"></div>'+
+   '<label class="posted"><input type="checkbox" data-done'+(isDone?' checked':'')+'> Posté</label></div></article>';
+}
+async function saveMedia(p,msg){
+  const media=(p.media||[]).filter(okPath);
+  msg.textContent='Préparation…';
+  try{
+    const files=await Promise.all(media.map(async(u,i)=>{const b=await (await fetch(u)).blob();const ext=u.split('.').pop();return new File([b],p.id+(media.length>1?'-'+String(i+1).padStart(2,'0'):'')+'.'+ext,{type:b.type||(ext==='mp4'?'video/mp4':'image/png')})}));
+    if(navigator.canShare&&navigator.canShare({files})){
+      await navigator.share({files});
+      msg.textContent='Partagé.';
+      return;
+    }
+    for(const f of files){const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+    msg.textContent=files.length>1?'Les '+files.length+' fichiers sont téléchargés.':'Téléchargé.';
+  }catch(e){
+    msg.textContent=(e&&e.name==='AbortError')?'Annulé.':'Impossible d’enregistrer ici. Appuie longuement sur la vidéo ou l’image pour l’enregistrer.';
+  }
+}
+document.querySelector('.bar').addEventListener('click',e=>{const b=e.target.closest('[data-app]');if(!b)return;app=b.dataset.app;document.querySelectorAll('[data-app]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});
+document.getElementById('hideDone').addEventListener('change',render);
+document.getElementById('list').addEventListener('click',async e=>{
+  const c=e.target.closest('.card');if(!c)return;
+  const p=posts.find(x=>x.id===c.dataset.id);if(!p)return;
+  const msg=c.querySelector('.msg');
+  if(e.target.closest('[data-copy]')){
+    const text=p.caption+((p.hashtags||[]).length?'\n\n'+p.hashtags.join(' '):'');
+    try{await navigator.clipboard.writeText(text);msg.textContent='Légende copiée.'}catch(err){msg.textContent='Copie refusée : sélectionne le texte au-dessus et copie-le.'}
+  }else if(e.target.closest('[data-save]')){saveMedia(p,msg)}
+  else if(e.target.closest('[data-prev],[data-next]')){const s=c.querySelector('[data-strip]');s.scrollBy({left:(e.target.closest('[data-next]')?1:-1)*s.clientWidth,behavior:'smooth'})}
+});
+document.getElementById('list').addEventListener('change',e=>{
+  if(!e.target.matches('[data-done]'))return;
+  const id=e.target.closest('.card').dataset.id;
+  if(e.target.checked)done[id]=Date.now();else delete done[id];
+  saveDone();render();
+});
+document.addEventListener('keydown',e=>{const s=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.card')?.querySelector('[data-strip]');if(!s)return;if(e.key==='ArrowRight')s.scrollBy({left:s.clientWidth});if(e.key==='ArrowLeft')s.scrollBy({left:-s.clientWidth})});
+fetch('posts.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{posts=Array.isArray(d)?d:[];render()}).catch(()=>{document.getElementById('list').innerHTML='<p class="empty">Impossible de charger les posts.</p>'});
+}
+</script>
+</body>
+</html>
