@@ -1,0 +1,106 @@
+[
+ {
+  "id": "stopsugar-2026-12-10-s1",
+  "app": "stopsugar",
+  "batch": "2026-12-10",
+  "day": "2026-12-11",
+  "format": "carousel",
+  "account": "howmuchsugar (TikTok, FR)",
+  "media": [
+   "media/stopsugar/2026-12-10-s1/01.jpg",
+   "media/stopsugar/2026-12-10-s1/02.jpg",
+   "media/stopsugar/2026-12-10-s1/03.jpg",
+   "media/stopsugar/2026-12-10-s1/04.jpg",
+   "media/stopsugar/2026-12-10-s1/05.jpg",
+   "media/stopsugar/2026-12-10-s1/06.jpg"
+  ],
+  "hook": "J'ai compté le sucre d'un petit-déj « équilibré ».",
+  "caption": "Chiffres des étiquettes : jus d'orange Tropicana pur jus 8,6 g/100 ml, Nutella 8,4 g par portion de 15 g. Reco OMS 2015 : moins de 10 % des apports en sucres libres, idéalement moins de 5 % (environ 25 g par jour). Tu bois du jus le matin, toi ?",
+  "hashtags": [
+   "sucre",
+   "sucrecaché",
+   "petitdej",
+   "nutrition",
+   "mangermieux"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)"
+ },
+ {
+  "id": "stopsugar-2026-12-10-s2",
+  "app": "stopsugar",
+  "batch": "2026-12-10",
+  "day": "2026-12-12",
+  "format": "carousel",
+  "account": "howmuchsugar (TikTok, FR)",
+  "media": [
+   "media/stopsugar/2026-12-10-s2/01.jpg",
+   "media/stopsugar/2026-12-10-s2/02.jpg",
+   "media/stopsugar/2026-12-10-s2/03.jpg",
+   "media/stopsugar/2026-12-10-s2/04.jpg",
+   "media/stopsugar/2026-12-10-s2/05.jpg",
+   "media/stopsugar/2026-12-10-s2/06.jpg"
+  ],
+  "hook": "Canette de soda ou boisson « fruitée » : laquelle a le plus de sucre ?",
+  "caption": "Chiffres des étiquettes : Coca-Cola 10,6 g/100 ml, Oasis Tropical 7,8 à 8,2 g/100 ml selon les bouteilles, Tropicana 8,6 g/100 ml. 1 morceau de sucre ≈ 6 g. Tu l'aurais classée où, l'Oasis ?",
+  "hashtags": [
+   "sucre",
+   "soda",
+   "boissons",
+   "nutrition",
+   "sucrecaché"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)"
+ },
+ {
+  "id": "stopsugar-2026-12-10-s3",
+  "app": "stopsugar",
+  "batch": "2026-12-10",
+  "day": "2026-12-13",
+  "format": "carousel",
+  "account": "howmuchsugar (TikTok, FR)",
+  "media": [
+   "media/stopsugar/2026-12-10-s3/01.jpg",
+   "media/stopsugar/2026-12-10-s3/02.jpg",
+   "media/stopsugar/2026-12-10-s3/03.jpg",
+   "media/stopsugar/2026-12-10-s3/04.jpg",
+   "media/stopsugar/2026-12-10-s3/05.jpg",
+   "media/stopsugar/2026-12-10-s3/06.jpg"
+  ],
+  "hook": "Le ketchup, c'est presque un quart de sucre.",
+  "caption": "Chiffres des étiquettes : ketchup Heinz 22,8 g/100 g, Nutella 56,3 g/100 g, jus d'orange Tropicana 8,6 g/100 ml. Lequel t'a le plus surpris ?",
+  "hashtags": [
+   "sucre",
+   "étiquette",
+   "ketchup",
+   "nutrition",
+   "courses"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)"
+ },
+ {
+  "id": "stopsugar-2026-12-10-s4",
+  "app": "stopsugar",
+  "batch": "2026-12-10",
+  "day": "2026-12-14",
+  "format": "carousel",
+  "account": "howmuchsugar (TikTok, FR)",
+  "media": [
+   "media/stopsugar/2026-12-10-s4/01.jpg",
+   "media/stopsugar/2026-12-10-s4/02.jpg",
+   "media/stopsugar/2026-12-10-s4/03.jpg",
+   "media/stopsugar/2026-12-10-s4/04.jpg",
+   "media/stopsugar/2026-12-10-s4/05.jpg",
+   "media/stopsugar/2026-12-10-s4/06.jpg"
+  ],
+  "hook": "Une journée « normale » : presque 3 fois la reco idéale de l'OMS en sucre.",
+  "caption": "Chiffres des étiquettes (Tropicana, Heinz, Oasis Tropical). Reco OMS 2015 : moins de 10 % des apports en sucres libres, idéalement moins de 5 % (environ 25 g par jour). Et ta journée, elle ressemble à ça ?",
+  "hashtags": [
+   "sucre",
+   "sucrecaché",
+   "nutrition",
+   "journéetype",
+   "OMS"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)"
+ }
+]

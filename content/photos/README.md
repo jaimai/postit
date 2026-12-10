@@ -36,3 +36,12 @@ Dans la spec : `"slides": [["texte", "<app>/<fichier>.jpg"], ...]`. Varier les p
 - 41 salon calme, jeu de cubes sur le tapis
 - 42 deux cafés sur une table de café (échange apaisé)
 - 43 vélo d'enfant contre une clôture de jardin, matin
+
+## stopsugar (compte howmuchsugar, FR ; produits génériques, logos floutés)
+- 00 petit-déj : verre de jus d'orange, tartines
+- 01 tartine de pâte à tartiner (pot flouté en haut)
+- 02 canette rouge floutée sur une table de café
+- 03 tas de morceaux de sucre sur fond noir (hook, total)
+- 04 bouteille de boisson orange au soleil (étiquette floutée)
+- 05 frites avec ketchup
+- 06 rayon boissons de supermarché (flouté)

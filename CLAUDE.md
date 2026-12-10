@@ -33,6 +33,7 @@ La référence est le lot du 25/11 (voir `content/archive/2026-11-25.json` et se
 
 ## Règles de contenu
 **Stop Sugar : pas de contenu organique depuis le 07/12/2026** (décision de Thomas). L'effort porte sur les créas de la pub Meta, produites à part. Les règles ci-dessous restent valables pour ces créas.
+**Exception (demande de Thomas, 10/12/2026) : compte TikTok non marqué `howmuchsugar`, en français**, slideshows « combien de sucre dans… ». Seulement sur demande de Thomas, pas dans les lots automatiques. Chiffres tirés des étiquettes (Open Food Facts, sites des marques) et de l'OMS, sources dans la légende ; 1 morceau ≈ 6 g. Jamais de faux témoignage à la 1re personne (« j'ai perdu… », « 23 jours pour moi ») : l'app est présentée comme une appli qui existe (« une appli comme Stop Sugar… »). Photos de produits génériques sans logo. Rappeler à Thomas d'activer la mention de contenu promotionnel de TikTok.
 
 - Stop Sugar : jamais de promesse médicale (« guérit », « traite »), jamais de culpabilisation, pas de chiffres inventés.
 - StressLess : « ton stress est une météo, il passe ». Un reset de 2 minutes avec Sora, un chat gris rond qui tient un petit nuage (son stress), sous un ciel qui reflète le niveau de stress (orage → ciel clair). Ton doux, jamais culpabilisant, jamais de promesse médicale (« soigne », « thérapie ») : l'app aide à gérer le stress et ne remplace pas un avis médical. Couleurs et polices : voir `docs/v3/` et `lib/sky.ts` du repo stresslessv2 (Bricolage Grotesque pour les titres, Literata pour le texte).

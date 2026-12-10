@@ -149,3 +149,9 @@ Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne
 2026-11-22 | brutal | Your day, on an honest receipt.
 2026-11-22 | brutal | Nobody is coming. Get up.
 2026-11-22 | brutal | Warning: side effects of later.
+
+## 2026-12-10 — Stop Sugar (howmuchsugar, FR)
+- J'ai compté le sucre d'un petit-déj « équilibré ».
+- Canette de soda ou boisson « fruitée » : laquelle a le plus de sucre ?
+- Le ketchup, c'est presque un quart de sucre.
+- Une journée « normale » : presque 3 fois la reco idéale de l'OMS en sucre.

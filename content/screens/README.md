@@ -29,3 +29,8 @@ Régénérer après de nouvelles captures : `python3 tools/make_screens.py <doss
 - echange — proposer un échange de jours
 - depenses — dépenses partagées et remboursements
 - reglages — foyer, garde et vacances
+
+## stopsugar
+- accueil-fr — « Sans Sucre ! », compteur de jours, bouton « J'ai une envie ! », résistées / rechutes
+- stats-fr — « Vos Stats » : argent économisé, série, taux de succès (barre d'onglets en anglais)
+- home-en — accueil en anglais

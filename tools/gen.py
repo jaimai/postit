@@ -553,7 +553,9 @@ def slideshow(post, out_dir):
         lines = []
         for para in text.split('\n'):  # explicit line breaks in the spec are kept
             cur = ''
-            for wd in para.split():
+            for wd in para.split(' '):  # non-breaking spaces (e.g. '25\u00a0cl') keep numbers with their unit
+                if not wd:
+                    continue
                 t = (cur + ' ' + wd).strip()
                 if d.textlength(t, font=f) <= w - 180:
                     cur = t

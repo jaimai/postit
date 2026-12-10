@@ -15,6 +15,9 @@ SOURCES = {
     'alternly': [(AL % 1, 'accueil', (132, 545, 1164, 2740)), (AL % 2, 'calendrier', (132, 545, 1164, 2740)),
                  (AL % 3, 'echange', (132, 545, 1164, 2740)), (AL % 4, 'depenses', (132, 545, 1164, 2740)),
                  (AL % 5, 'reglages', (132, 545, 1164, 2740))],
+    'stopsugar': [('stopsugar/docs/appstore-assets/_captures/home-fr.png', 'accueil-fr', None),
+                  ('stopsugar/docs/appstore-assets/_captures/stats-fr.png', 'stats-fr', None),
+                  ('stopsugar/docs/appstore-assets/_captures/home-en.png', 'home-en', None)],
     'brutal': [('insultme/screenshot/IMG_4526.PNG', 'quote-dark', None), ('insultme/screenshot/IMG_4527.PNG', 'quote-orange', None)]
               + [(os.path.join(SRC, 'brutal', n + '.jpg'), n, None) for n in
                  ('roast-me', 'feed-goal', 'feed-explore', 'my-words', 'profile', 'notifications', 'widget')],
