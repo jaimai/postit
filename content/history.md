@@ -2,6 +2,20 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-13 | brutal | 3 sentences you say right before you quit.
+2026-12-13 | brutal | "No time." Your screen time disagrees.
+2026-12-13 | brutal | WARNING: your tomorrow has an expiry date.
+2026-12-13 | brutal | 14 days left in 2026. Pick one thing and finish it.
+2026-12-13 | stressless | Monday, 8 AM. Inbox: 47. Chest: tight. Try this.
+2026-12-13 | stressless | When your head is loud, give your hands a job.
+2026-12-13 | stressless | Stress at 8? One cyclic sigh. Breathe with me.
+2026-12-13 | stressless | Thoughts looping at 11 PM? Park them for tomorrow.
+2026-12-13 | alternly | 31 décembre : qui garde les enfants ? 4 options pour décider en douceur.
+2026-12-13 | alternly | Enfant malade pendant votre garde : qui fait quoi ?
+2026-12-13 | alternly | Un changement de planning : comment le dire aux enfants sans les inquiéter ?
+2026-12-13 | alternly | Grands-parents pendant les fêtes : qui voit qui, quand ?
+2026-12-13 | stopsugar | Une canette d'énergisant, c'est combien de morceaux de sucre ?
+2026-12-13 | stopsugar | Frosties ou Chocapic : lequel a le plus de sucre ?
 2026-12-09 | brutal | Friday. You have 3 days to fix the week you wasted.
 2026-12-09 | brutal | WARNING: you said "after the holidays".
 2026-12-09 | brutal | 5 things that feel like progress but aren't

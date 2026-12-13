@@ -1,0 +1,352 @@
+[
+ {
+  "id": "brutal-2026-12-13-s1",
+  "app": "brutal",
+  "batch": "2026-12-13",
+  "day": "2026-12-14",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-13-s1/01.jpg",
+   "media/brutal/2026-12-13-s1/02.jpg",
+   "media/brutal/2026-12-13-s1/03.jpg",
+   "media/brutal/2026-12-13-s1/04.jpg",
+   "media/brutal/2026-12-13-s1/05.jpg",
+   "media/brutal/2026-12-13-s1/06.jpg"
+  ],
+  "hook": "3 sentences you say right before you quit.",
+  "caption": "Number 2 is the one I keep using. Brutal on the excuse, never on you. Which sentence is yours: 1, 2 or 3?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset"
+  ],
+  "sound": "Dark ambient, trending slow beat"
+ },
+ {
+  "id": "brutal-2026-12-13-s2",
+  "app": "brutal",
+  "batch": "2026-12-13",
+  "day": "2026-12-15",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-13-s2/01.jpg",
+   "media/brutal/2026-12-13-s2/02.jpg",
+   "media/brutal/2026-12-13-s2/03.jpg",
+   "media/brutal/2026-12-13-s2/04.jpg",
+   "media/brutal/2026-12-13-s2/05.jpg",
+   "media/brutal/2026-12-13-s2/06.jpg"
+  ],
+  "hook": "\"No time.\" Your screen time disagrees.",
+  "caption": "30 minutes a day is 3.5 hours a week. Same phone, different use. How many hours was your screen time yesterday?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#screentime",
+   "#discipline",
+   "#nomoreexcuses"
+  ],
+  "sound": "Dark cinematic phonk, low volume"
+ },
+ {
+  "id": "brutal-2026-12-13-v1",
+  "app": "brutal",
+  "batch": "2026-12-13",
+  "day": "2026-12-16",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-12-13-v1/video.mp4"
+  ],
+  "hook": "WARNING: your tomorrow has an expiry date.",
+  "caption": "Ten minutes is not a big promise. It's a start. What's your 10 minutes?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Tense minimal bass / trending motivational sound",
+  "poster": "media/brutal/2026-12-13-v1/poster.jpg"
+ },
+ {
+  "id": "brutal-2026-12-13-s3",
+  "app": "brutal",
+  "batch": "2026-12-13",
+  "day": "2026-12-17",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-13-s3/01.jpg",
+   "media/brutal/2026-12-13-s3/02.jpg",
+   "media/brutal/2026-12-13-s3/03.jpg",
+   "media/brutal/2026-12-13-s3/04.jpg",
+   "media/brutal/2026-12-13-s3/05.jpg",
+   "media/brutal/2026-12-13-s3/06.jpg"
+  ],
+  "hook": "14 days left in 2026. Pick one thing and finish it.",
+  "caption": "Fourteen days is plenty if you stop negotiating. What's your one thing?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#newyear",
+   "#discipline",
+   "#mindset"
+  ],
+  "sound": "Dark ambient, slow beat"
+ },
+ {
+  "id": "stressless-2026-12-13-s1",
+  "app": "stressless",
+  "batch": "2026-12-13",
+  "day": "2026-12-14",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-13-s1/01.jpg",
+   "media/stressless/2026-12-13-s1/02.jpg",
+   "media/stressless/2026-12-13-s1/03.jpg",
+   "media/stressless/2026-12-13-s1/04.jpg",
+   "media/stressless/2026-12-13-s1/05.jpg",
+   "media/stressless/2026-12-13-s1/06.jpg"
+  ],
+  "hook": "Monday, 8 AM. Inbox: 47. Chest: tight. Try this.",
+  "caption": "The cyclic sigh: two short inhales, one long exhale. A few rounds can take the edge off. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhere's your stress now, out of 10?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#mondaymotivation",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "stressless-2026-12-13-s2",
+  "app": "stressless",
+  "batch": "2026-12-13",
+  "day": "2026-12-15",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-13-s2/01.jpg",
+   "media/stressless/2026-12-13-s2/02.jpg",
+   "media/stressless/2026-12-13-s2/03.jpg",
+   "media/stressless/2026-12-13-s2/04.jpg",
+   "media/stressless/2026-12-13-s2/05.jpg",
+   "media/stressless/2026-12-13-s2/06.jpg"
+  ],
+  "hook": "When your head is loud, give your hands a job.",
+  "caption": "Small things for your body while your mind catches up. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhich one will you try first?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#anxietytips",
+   "#selfcare",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, rain"
+ },
+ {
+  "id": "stressless-2026-12-13-v1",
+  "app": "stressless",
+  "batch": "2026-12-13",
+  "day": "2026-12-16",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-12-13-v1/video.mp4"
+  ],
+  "hook": "Stress at 8? One cyclic sigh. Breathe with me.",
+  "caption": "One cyclic sigh, twice. Do it with the sky above you. StressLess helps you manage stress. It doesn't replace medical advice.\n\nDid your shoulders come down?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#breathwork",
+   "#cyclicsigh",
+   "#calm"
+  ],
+  "sound": "Calm ambient pad, rain",
+  "poster": "media/stressless/2026-12-13-v1/poster.jpg"
+ },
+ {
+  "id": "stressless-2026-12-13-s3",
+  "app": "stressless",
+  "batch": "2026-12-13",
+  "day": "2026-12-17",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-13-s3/01.jpg",
+   "media/stressless/2026-12-13-s3/02.jpg",
+   "media/stressless/2026-12-13-s3/03.jpg",
+   "media/stressless/2026-12-13-s3/04.jpg",
+   "media/stressless/2026-12-13-s3/05.jpg",
+   "media/stressless/2026-12-13-s3/06.jpg"
+  ],
+  "hook": "Thoughts looping at 11 PM? Park them for tomorrow.",
+  "caption": "Putting a worry on paper tells your brain it doesn't have to hold it all night. If trouble sleeping lasts, talk to a doctor. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat are you parking tonight?",
+  "hashtags": [
+   "#stressless",
+   "#overthinking",
+   "#sleeptips",
+   "#stressrelief",
+   "#calm"
+  ],
+  "sound": "Soft piano, rain"
+ },
+ {
+  "id": "alternly-2026-12-13-s1",
+  "app": "alternly",
+  "batch": "2026-12-13",
+  "day": "2026-12-14",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-13-s1/01.jpg",
+   "media/alternly/2026-12-13-s1/02.jpg",
+   "media/alternly/2026-12-13-s1/03.jpg",
+   "media/alternly/2026-12-13-s1/04.jpg",
+   "media/alternly/2026-12-13-s1/05.jpg",
+   "media/alternly/2026-12-13-s1/06.jpg"
+  ],
+  "hook": "31 décembre : qui garde les enfants ? 4 options pour décider en douceur.",
+  "caption": "Le plus important : décider avant le 20, et que l'enfant sache à quoi s'attendre. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nChez vous, c'est quelle option ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#parentalité",
+   "#famille",
+   "#nouvelan"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "alternly-2026-12-13-s2",
+  "app": "alternly",
+  "batch": "2026-12-13",
+  "day": "2026-12-15",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-13-s2/01.jpg",
+   "media/alternly/2026-12-13-s2/02.jpg",
+   "media/alternly/2026-12-13-s2/03.jpg",
+   "media/alternly/2026-12-13-s2/04.jpg",
+   "media/alternly/2026-12-13-s2/05.jpg",
+   "media/alternly/2026-12-13-s2/06.jpg"
+  ],
+  "hook": "Enfant malade pendant votre garde : qui fait quoi ?",
+  "caption": "Un enfant malade, c'est déjà assez de stress : une règle simple et écrite aide tout le monde. En cas de doute sur sa santé, voyez un médecin. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nQuel réflexe vous aide le plus ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#parentalité",
+   "#famille",
+   "#enfantmalade"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "alternly-2026-12-13-s3",
+  "app": "alternly",
+  "batch": "2026-12-13",
+  "day": "2026-12-16",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-13-s3/01.jpg",
+   "media/alternly/2026-12-13-s3/02.jpg",
+   "media/alternly/2026-12-13-s3/03.jpg",
+   "media/alternly/2026-12-13-s3/04.jpg",
+   "media/alternly/2026-12-13-s3/05.jpg",
+   "media/alternly/2026-12-13-s3/06.jpg"
+  ],
+  "hook": "Un changement de planning : comment le dire aux enfants sans les inquiéter ?",
+  "caption": "Les enfants s'adaptent mieux quand ils savent à l'avance. Un psychologue ou un médiateur familial peut aider si la situation est difficile. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nEt vous, comment l'annoncez-vous ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#parentalité",
+   "#famille"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "alternly-2026-12-13-s4",
+  "app": "alternly",
+  "batch": "2026-12-13",
+  "day": "2026-12-17",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-13-s4/01.jpg",
+   "media/alternly/2026-12-13-s4/02.jpg",
+   "media/alternly/2026-12-13-s4/03.jpg",
+   "media/alternly/2026-12-13-s4/04.jpg",
+   "media/alternly/2026-12-13-s4/05.jpg",
+   "media/alternly/2026-12-13-s4/06.jpg"
+  ],
+  "hook": "Grands-parents pendant les fêtes : qui voit qui, quand ?",
+  "caption": "Prévoir les visites tôt évite les tensions de dernière minute. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nChez vous, quelles visites sont déjà calées ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#parentalité",
+   "#famille",
+   "#grandsparents"
+  ],
+  "sound": "Sans musique, ou piano doux"
+ },
+ {
+  "id": "stopsugar-2026-12-13-s1",
+  "app": "stopsugar",
+  "batch": "2026-12-13",
+  "day": "2026-12-14",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-12-13-s1/01.jpg",
+   "media/stopsugar/2026-12-13-s1/02.jpg",
+   "media/stopsugar/2026-12-13-s1/03.jpg",
+   "media/stopsugar/2026-12-13-s1/04.jpg",
+   "media/stopsugar/2026-12-13-s1/05.jpg",
+   "media/stopsugar/2026-12-13-s1/06.jpg"
+  ],
+  "hook": "Une canette d'énergisant, c'est combien de morceaux de sucre ?",
+  "caption": "Chiffres des étiquettes : Red Bull 11 g/100 ml, 27 g par canette de 250 ml (redbull.com) ; Monster Energy 8,4 g/100 ml (Open Food Facts), soit ≈ 42 g pour 500 ml. 1 morceau de sucre ≈ 6 g. Reco OMS : moins de 10 % des apports énergétiques en sucres libres, idéalement moins de 5 % (≈ 25 g/jour) (sante.fr). Tu en bois combien par semaine ?",
+  "hashtags": [
+   "#sucre",
+   "#sucrecaché",
+   "#nutrition",
+   "#mangermieux",
+   "#boissonenergisante"
+  ],
+  "sound": "Son tendance calme ou narratif, volume bas (le texte se lit)",
+  "account": "howmuchsugar (TikTok, FR)"
+ },
+ {
+  "id": "stopsugar-2026-12-13-s2",
+  "app": "stopsugar",
+  "batch": "2026-12-13",
+  "day": "2026-12-16",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-12-13-s2/01.jpg",
+   "media/stopsugar/2026-12-13-s2/02.jpg",
+   "media/stopsugar/2026-12-13-s2/03.jpg",
+   "media/stopsugar/2026-12-13-s2/04.jpg",
+   "media/stopsugar/2026-12-13-s2/05.jpg",
+   "media/stopsugar/2026-12-13-s2/06.jpg"
+  ],
+  "hook": "Frosties ou Chocapic : lequel a le plus de sucre ?",
+  "caption": "Chiffres des étiquettes : Frosties 37 g de sucres/100 g, 11 g par portion de 30 g ; Chocapic 19,9 g/100 g (pages produit Auchan.fr), soit ≈ 6 g pour 30 g. 1 morceau de sucre ≈ 6 g. Reco OMS : moins de 10 % des apports énergétiques en sucres libres, idéalement moins de 5 % (sante.fr). Ton bol du matin, il fait combien de grammes ?",
+  "hashtags": [
+   "#sucre",
+   "#sucrecaché",
+   "#nutrition",
+   "#mangermieux",
+   "#petitdejeuner",
+   "#cereales"
+  ],
+  "sound": "Son tendance calme ou narratif, volume bas (le texte se lit)",
+  "account": "howmuchsugar (TikTok, FR)"
+ }
+]
