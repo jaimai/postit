@@ -2,6 +2,16 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-16 | brutal | Your 2026 goals are still sitting in your notes app.
+2026-12-16 | brutal | WARNING: this video is 15 seconds. Your excuse has lasted a year.
+2026-12-16 | brutal | Before you say "I'll do it tomorrow", answer these 3 questions.
+2026-12-16 | stressless | Friday, 4 PM. Brain: fried. Try a 2-minute walk.
+2026-12-16 | stressless | Breathe out twice as long as you breathe in.
+2026-12-16 | stressless | How do you know a reset worked? Measure it.
+2026-12-16 | alternly | Noël chez l'un, Noël chez l'autre : comment l'expliquer à un enfant ?
+2026-12-16 | alternly | Le judo du mercredi, le piano du jeudi : qui emmène l'enfant ?
+2026-12-16 | alternly | « Je veux pas y aller » : que faire quand l'enfant hésite au moment de changer de maison ?
+2026-12-16 | stopsugar | Une bouteille de Fanta Orange de 50 cl, c'est combien de morceaux de sucre ?
 2026-12-13 | brutal | 3 sentences you say right before you quit.
 2026-12-13 | brutal | "No time." Your screen time disagrees.
 2026-12-13 | brutal | WARNING: your tomorrow has an expiry date.

@@ -1,0 +1,247 @@
+[
+ {
+  "id": "brutal-2026-12-16-s1",
+  "app": "brutal",
+  "batch": "2026-12-16",
+  "day": "2026-12-18",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-16-s1/01.jpg",
+   "media/brutal/2026-12-16-s1/02.jpg",
+   "media/brutal/2026-12-16-s1/03.jpg",
+   "media/brutal/2026-12-16-s1/04.jpg",
+   "media/brutal/2026-12-16-s1/05.jpg",
+   "media/brutal/2026-12-16-s1/06.jpg"
+  ],
+  "hook": "Your 2026 goals are still sitting in your notes app.",
+  "caption": "Brutal on the excuse, never on you. Under two weeks left in 2026 is plenty if you stop negotiating. Which one is yours: 1 or 2?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset"
+  ],
+  "sound": "Dark ambient, trending slow beat"
+ },
+ {
+  "id": "brutal-2026-12-16-v1",
+  "app": "brutal",
+  "batch": "2026-12-16",
+  "day": "2026-12-19",
+  "format": "video",
+  "media": [
+   "media/brutal/2026-12-16-v1/video.mp4"
+  ],
+  "hook": "WARNING: this video is 15 seconds. Your excuse has lasted a year.",
+  "caption": "Ten minutes. Timer on. That's the whole rule. Brutal on the excuse, never on you. What are you starting in the next ten minutes?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#selfimprovement"
+  ],
+  "sound": "Tense minimal bass / trending motivational sound",
+  "poster": "media/brutal/2026-12-16-v1/poster.jpg"
+ },
+ {
+  "id": "brutal-2026-12-16-s2",
+  "app": "brutal",
+  "batch": "2026-12-16",
+  "day": "2026-12-20",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-16-s2/01.jpg",
+   "media/brutal/2026-12-16-s2/02.jpg",
+   "media/brutal/2026-12-16-s2/03.jpg",
+   "media/brutal/2026-12-16-s2/04.jpg",
+   "media/brutal/2026-12-16-s2/05.jpg",
+   "media/brutal/2026-12-16-s2/06.jpg"
+  ],
+  "hook": "Before you say \"I'll do it tomorrow\", answer these 3 questions.",
+  "caption": "Ask them out loud. Brutal on the excuse, never on you. What's your number for question 3?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#procrastination",
+   "#mindset"
+  ],
+  "sound": "Dark cinematic phonk, low volume"
+ },
+ {
+  "id": "stressless-2026-12-16-s1",
+  "app": "stressless",
+  "batch": "2026-12-16",
+  "day": "2026-12-18",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-16-s1/01.jpg",
+   "media/stressless/2026-12-16-s1/02.jpg",
+   "media/stressless/2026-12-16-s1/03.jpg",
+   "media/stressless/2026-12-16-s1/04.jpg",
+   "media/stressless/2026-12-16-s1/05.jpg",
+   "media/stressless/2026-12-16-s1/06.jpg"
+  ],
+  "hook": "Friday, 4 PM. Brain: fried. Try a 2-minute walk.",
+  "caption": "A short walk can take the edge off a long week. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhere's your stress right now, out of 10?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#mindfulwalk",
+   "#fridayreset",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "stressless-2026-12-16-v1",
+  "app": "stressless",
+  "batch": "2026-12-16",
+  "day": "2026-12-19",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-12-16-v1/video.mp4"
+  ],
+  "hook": "Breathe out twice as long as you breathe in.",
+  "caption": "In for 4, out for 8. The long exhale is the part that counts. StressLess helps you manage stress. It doesn't replace medical advice.\n\nHow long was your exhale?",
+  "hashtags": [
+   "#stressless",
+   "#breathwork",
+   "#stressrelief",
+   "#breathewithme",
+   "#calm",
+   "#weekendreset"
+  ],
+  "sound": "Soft ambient pad, very low volume",
+  "poster": "media/stressless/2026-12-16-v1/poster.jpg"
+ },
+ {
+  "id": "stressless-2026-12-16-s2",
+  "app": "stressless",
+  "batch": "2026-12-16",
+  "day": "2026-12-20",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-16-s2/01.jpg",
+   "media/stressless/2026-12-16-s2/02.jpg",
+   "media/stressless/2026-12-16-s2/03.jpg",
+   "media/stressless/2026-12-16-s2/04.jpg",
+   "media/stressless/2026-12-16-s2/05.jpg",
+   "media/stressless/2026-12-16-s2/06.jpg"
+  ],
+  "hook": "How do you know a reset worked? Measure it.",
+  "caption": "Rate it before, rate it after. Some days it's 7 → 6, some days 7 → 4: both count. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat's your number right now?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#selfcheckin",
+   "#sundayreset",
+   "#calm"
+  ],
+  "sound": "Soft lo-fi, gentle piano"
+ },
+ {
+  "id": "alternly-2026-12-16-s1",
+  "app": "alternly",
+  "batch": "2026-12-16",
+  "day": "2026-12-18",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-16-s1/01.jpg",
+   "media/alternly/2026-12-16-s1/02.jpg",
+   "media/alternly/2026-12-16-s1/03.jpg",
+   "media/alternly/2026-12-16-s1/04.jpg",
+   "media/alternly/2026-12-16-s1/05.jpg",
+   "media/alternly/2026-12-16-s1/06.jpg"
+  ],
+  "hook": "Noël chez l'un, Noël chez l'autre : comment l'expliquer à un enfant ?",
+  "caption": "Un enfant vit mieux un changement qu'il a vu venir. Quelques idées : en parler tôt avec des mots simples, lui montrer les jours sur un calendrier, lui dire qu'il a le droit d'être content des deux Noëls, et ne pas commenter l'autre foyer devant lui. Un calendrier partagé comme Alternly aide les deux parents à dire la même chose. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nEt chez vous, comment l'annoncez-vous ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#alternly",
+   "#parentalité"
+  ],
+  "sound": "Piano doux, tempo calme"
+ },
+ {
+  "id": "alternly-2026-12-16-s2",
+  "app": "alternly",
+  "batch": "2026-12-16",
+  "day": "2026-12-19",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-16-s2/01.jpg",
+   "media/alternly/2026-12-16-s2/02.jpg",
+   "media/alternly/2026-12-16-s2/03.jpg",
+   "media/alternly/2026-12-16-s2/04.jpg",
+   "media/alternly/2026-12-16-s2/05.jpg",
+   "media/alternly/2026-12-16-s2/06.jpg"
+  ],
+  "hook": "Le judo du mercredi, le piano du jeudi : qui emmène l'enfant ?",
+  "caption": "Les activités de l'enfant sont une source de messages de dernière minute. Pour chacune, deux questions : qui emmène, qui récupère ? Et une troisième avant l'inscription : qui paie ? Un outil de dépenses partagées comme Alternly garde le compte pour les deux parents. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nChez vous, qui fait les trajets du mercredi ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#alternly",
+   "#parentalité"
+  ],
+  "sound": "Guitare légère, tempo calme"
+ },
+ {
+  "id": "alternly-2026-12-16-s3",
+  "app": "alternly",
+  "batch": "2026-12-16",
+  "day": "2026-12-20",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-16-s3/01.jpg",
+   "media/alternly/2026-12-16-s3/02.jpg",
+   "media/alternly/2026-12-16-s3/03.jpg",
+   "media/alternly/2026-12-16-s3/04.jpg",
+   "media/alternly/2026-12-16-s3/05.jpg",
+   "media/alternly/2026-12-16-s3/06.jpg"
+  ],
+  "hook": "« Je veux pas y aller » : que faire quand l'enfant hésite au moment de changer de maison ?",
+  "caption": "Une hésitation au moment du passage est fréquente. Ce qui aide souvent : accueillir ce qu'il ressent sans le corriger, lui donner un repère (savoir où il dort les jours suivants), garder un petit rituel de départ, et ne rien dire de l'autre foyer. Si cela dure, parlez-en à un psychologue ou à un médiateur familial. Pour toute question juridique, rapprochez-vous d'un avocat ou d'un médiateur familial.\n\nQuel petit rituel aide chez vous ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#alternly",
+   "#parentalité"
+  ],
+  "sound": "Piano doux, tempo lent"
+ },
+ {
+  "id": "stopsugar-2026-12-16-s1",
+  "app": "stopsugar",
+  "batch": "2026-12-16",
+  "day": "2026-12-19",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-12-16-s1/01.jpg",
+   "media/stopsugar/2026-12-16-s1/02.jpg",
+   "media/stopsugar/2026-12-16-s1/03.jpg",
+   "media/stopsugar/2026-12-16-s1/04.jpg",
+   "media/stopsugar/2026-12-16-s1/05.jpg",
+   "media/stopsugar/2026-12-16-s1/06.jpg"
+  ],
+  "account": "howmuchsugar (TikTok, FR)",
+  "hook": "Une bouteille de Fanta Orange de 50 cl, c'est combien de morceaux de sucre ?",
+  "caption": "Chiffres : étiquette Fanta Orange, 5,9 g de sucres pour 100 ml (site Coca-Cola France, fiche Auchan 50 cl). 1 morceau de sucre ≈ 6 g. Reco OMS 2015 : moins de 10 % de l'apport énergétique en sucres libres, idéalement moins de 5 % (environ 25 g par jour). Tu l'aurais classée où ?",
+  "hashtags": [
+   "sucre",
+   "sucrecaché",
+   "boissons",
+   "nutrition",
+   "étiquette"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)"
+ }
+]
