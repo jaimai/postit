@@ -2,6 +2,20 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-20 | brutal | 10 days left in 2026. Count what you actually finished.
+2026-12-20 | brutal | Rest day or quitting? 4 honest questions.
+2026-12-20 | brutal | "Everything's closed until January." Your goals aren't.
+2026-12-20 | brutal | WARNING: it's Christmas Eve. Your goals didn't take the day off.
+2026-12-20 | stressless | Crowded store. Long line. Stress: 8/10.
+2026-12-20 | stressless | 5 places to reset where no one will notice.
+2026-12-20 | stressless | Christmas Eve is tomorrow. Plan the reset, not just the menu.
+2026-12-20 | stressless | Christmas Eve. Chest tight? Breathe with me for 30 seconds.
+2026-12-20 | alternly | Le 24 au soir, l'enfant change de maison : 3 messages à envoyer la veille.
+2026-12-20 | alternly | L'enfant appelle l'autre parent le soir de Noël. Que dire ?
+2026-12-20 | alternly | Frais de fêtes : cadeaux, repas, trajets. Comment partager sans se disputer ?
+2026-12-20 | alternly | Pas d'enfants ce soir ? 4 idées pour que ça pique un peu moins.
+2026-12-20 | stopsugar | Une tartine de pâte à tartiner, c'est combien de morceaux de sucre ?
+2026-12-20 | stopsugar | Une canette de Coca, c'est combien de morceaux de sucre ?
 2026-12-16 | brutal | Your 2026 goals are still sitting in your notes app.
 2026-12-16 | brutal | WARNING: this video is 15 seconds. Your excuse has lasted a year.
 2026-12-16 | brutal | Before you say "I'll do it tomorrow", answer these 3 questions.
