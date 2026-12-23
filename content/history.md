@@ -2,6 +2,16 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-23 | brutal | Nobody is wrapping your discipline. 5 gifts only you can give yourself before 2027.
+2026-12-23 | brutal | "New year, new me" has no plan. Write these 3 things today.
+2026-12-23 | brutal | 4 DAYS LEFT IN 2026. Your resolution list has 10 lines. You will do 1.
+2026-12-23 | stressless | Family table. Old topic. Stress: 8/10.
+2026-12-23 | stressless | The day after Christmas, your sky is allowed to be cloudy.
+2026-12-23 | stressless | Sunday. Year-end is close. Stress: 8/10. Breathe with me.
+2026-12-23 | alternly | Les cadeaux de Noël dorment chez qui ? 3 règles pour éviter la valise de jouets.
+2026-12-23 | alternly | Entre Noël et le Nouvel An : 4 questions à régler pour la semaine.
+2026-12-23 | alternly | 3 résolutions de coparent qui tiennent vraiment (sans grand discours).
+2026-12-23 | stopsugar | Un verre de pur jus d'orange, c'est combien de morceaux de sucre ?
 2026-12-20 | brutal | 10 days left in 2026. Count what you actually finished.
 2026-12-20 | brutal | Rest day or quitting? 4 honest questions.
 2026-12-20 | brutal | "Everything's closed until January." Your goals aren't.
