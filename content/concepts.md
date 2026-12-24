@@ -1,10 +1,14 @@
 # Concepts test de la semaine (décision de Thomas, 24/12/2026)
 
-Chaque semaine, **un post « concept » par app** (Stop Sugar, Brutal, StressLess) sort du format habituel pour tester autre chose. Le format principal (slideshows) continue à côté. Produit par la tâche planifiée du vendredi, avec fal. Les posts réguliers restent produits par la tâche du dimanche et du mercredi.
+Chaque semaine, **un post « concept » par app** (Stop Sugar, Brutal, StressLess) sort du format habituel pour tester autre chose. Le format principal (slideshows) continue à côté. Produit par la tâche planifiée du vendredi, avec fal et Higgsfield. Les posts réguliers restent produits par la tâche du dimanche et du mercredi.
 
 ## Règles communes
-- **Budget fal : 1,50 $ maximum par app et par semaine** (environ 3 plans vidéo de 5 s plus 1 ou 2 images). Une seule nouvelle tentative par plan raté, jamais de série de variantes « pour voir ».
-- Modèles (prix vérifiés le 24/12/2026) : image ou nouvelle scène avec le même personnage : `fal-ai/nano-banana-2/edit` (0,08 $ l'image) ; plan vidéo : `minimax/h3-max-turbo/image-to-video` (0,20 $ les 5 s, 768p). L'ancien `fal-ai/minimax-h3-turbo/image-to-video` n'existe plus. Vérifier le prix avec `estimate_cost` avant de lancer si un modèle change.
+- **Langue** : Stop Sugar en français ; Brutal et StressLess en anglais (textes à l'écran, légendes, hashtags).
+- **Deux fournisseurs, au choix selon ce qui reste** (demande de Thomas, 24/12/2026 : économiser au maximum). Avant de générer, regarder le solde Higgsfield (`balance` du connecteur higs) et l'état du compte fal (`check_account_status`).
+  - **Stop Sugar : fal en priorité** (l'avatar y a été créé). Nouvelle scène avec le même visage : `fal-ai/nano-banana-2/edit` (0,08 $ l'image) ; plan vidéo : `minimax/h3-max-turbo/image-to-video` (0,20 $ les 5 s, 768p). L'ancien `fal-ai/minimax-h3-turbo/image-to-video` n'existe plus.
+  - **Brutal et StressLess : Higgsfield en priorité.** Image de départ : `soul_2` (0,12 crédit) ; plan vidéo : `grok_video_v15_lite`, 720p, 5 s, avec l'image en `start_image` (5 crédits). Ne jamais laisser `auto` pour la vidéo : le modèle par défaut coûte 35 crédits les 5 s.
+  - Si Higgsfield passe sous 20 crédits, tout faire sur fal. Si fal est bloqué, tout faire sur Higgsfield. Si les deux sont à sec, ne rien générer : faire le concept avec `content/photos/`, `content/screens/` et `gen.py`, et le dire dans le rapport.
+- **Budget maximum par app et par semaine : 1,50 $ sur fal ou 16 crédits sur Higgsfield** (environ 3 plans de 5 s). Une seule nouvelle tentative par plan raté, dans ce budget ; jamais de série de variantes « pour voir ». Réutiliser les plans déjà faits (`content/clips/<app>/`) quand ils conviennent, et y ranger les bons plans de la semaine (MP4 compressé, moins de 3 Mo). Prix vérifiés le 24/12/2026 : redemander un devis si le modèle change.
 - Vidéo finale : 9:16, 12 à 20 s, montée avec ffmpeg (plans fal + écran de l'app de `content/screens/` + texte incrusté dans les zones sûres). Pas de voix générée, pas de musique sous copyright : texte à l'écran, Thomas ajoute un son tendance dans TikTok.
 - Le 1er plan est le hook, visible et compréhensible dès la 1re seconde, sans l'app. L'app arrive au milieu (vers 40 %), intégrée à l'histoire, avec son vrai écran.
 - **Personnage généré par IA** : jamais de faux témoignage ni de résultat personnel (« j'ai perdu 5 kg », « 23 jours pour moi »). Le personnage montre, pose une question, réagit, explique ; il ne raconte pas une expérience vécue. Rappeler à Thomas d'activer l'étiquette « contenu généré par l'IA » de TikTok sur ces posts (et, pour Stop Sugar, la mention de contenu promotionnel).
@@ -30,11 +34,11 @@ Esthétique « Pinterest » : très beau, très simple, une seule couleur domina
 
 ## StressLess (anglais)
 Rester doux, jamais de promesse médicale. Sortir du slideshow « ciel » habituel.
-- `sl-sora-respire` — animer Sora (le chat gris rond qui tient son petit nuage, images dans `assets/sora/` du repo stresslessv2) avec `h3-max-turbo` : il inspire, souffle, le nuage rapetisse. Texte : « Breathe out with Sora. Longer than you breathe in. » Puis l'écran `stressless/breathe`.
+- `sl-sora-respire` — animer Sora (le chat gris rond qui tient son petit nuage, images dans `assets/sora/` du repo stresslessv2) : il inspire, souffle, le nuage rapetisse. Texte : « Breathe out with Sora. Longer than you breathe in. » Puis l'écran `stressless/breathe`.
 - `sl-pluie-15s` — 15 secondes pour souffler : fenêtre sous la pluie, tasse fumante, le texte guide une respiration (inspire 4 s, expire 6 s). Hook : « Do this before you open that email. »
 - `sl-2h-du-mat` — « 2 AM brain vs 2 minutes later » : chambre sombre, téléphone allumé, puis la même chambre au matin, lumière douce ; l'écran `stressless/proof` entre les deux.
 - `sl-meteo` — « Things that are weather, not you » : un ciel d'orage qui se dégage (plan fal), une liste courte par-dessus.
 
 ## Journal
-| Semaine | Stop Sugar | Brutal | StressLess | Coût fal |
-|---|---|---|---|---|
+| Semaine | Stop Sugar | Brutal | StressLess | Coût fal ($) | Coût Higgsfield (crédits) |
+|---|---|---|---|---|---|

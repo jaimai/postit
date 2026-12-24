@@ -29,7 +29,7 @@ Une seule vidéo par semaine (lot du dimanche), StressLess pour l'instant, est r
 - Suivi des vues : `content/views.md`.
 
 ## Volume et concepts (décision de Thomas, 24/12/2026)
-Au plus un post par jour et par app. Par semaine : Brutal 6 réguliers + 1 concept, StressLess 6 + 1 concept, Alternly 6, Stop Sugar 3 + 1 concept. Les réguliers : dimanche (Brutal 3, StressLess 3, Alternly 3, Stop Sugar 2) et mercredi (3, 3, 3, 1). Les concepts : tâche du vendredi, avec fal, selon `content/concepts.md` (budget 1,50 $ par app et par semaine).
+Au plus un post par jour et par app. Par semaine : Brutal 6 réguliers + 1 concept, StressLess 6 + 1 concept, Alternly 6, Stop Sugar 3 + 1 concept. Les réguliers : dimanche (Brutal 3, StressLess 3, Alternly 3, Stop Sugar 2) et mercredi (3, 3, 3, 1). Les concepts : tâche du vendredi, avec fal et Higgsfield, selon `content/concepts.md` (budget par app et par semaine : 1,50 $ ou 16 crédits).
 
 ## Niveau visuel attendu
 La référence est le lot du 25/11 (voir `content/archive/2026-11-25.json` et ses médias sur le site) : cadre type « étiquette d'avertissement », bandeau de marque, petite étiquette au-dessus du titre, compteur 01/07, « swipe » en bas, couleurs pleines (encre, os, jaune, rouge pour Brutal ; fond clair, bleu et orange pour Stop Sugar). `tools/gen.py` est volontairement simple : l'améliorer pour atteindre ce niveau plutôt que de baisser la qualité. Garder les bruitages.
