@@ -3,7 +3,7 @@
 _Créé le 2026-11-25. À relire avant chaque lot, et à compléter seulement s'il y a du nouveau._
 
 ## Consignes de Thomas
-- Langue : anglais pour Brutal et StressLess, français pour Alternly. Stop Sugar : pas d'organique (pub Meta à part).
+- Langue : anglais pour Brutal et StressLess, français pour Alternly. Stop Sugar : français, compte non marqué howmuchsugar (voir CLAUDE.md).
 - **Méthode « slideshow TikTok » (09/12/2026)** : le format principal sur TikTok devient le diaporama photo (type `slideshow` de `gen.py`, 1080×1920, mode photo de TikTok).
   - **6 slides** (jusqu'à 9). Slide 1 = le hook qui arrête le scroll : s'il est faible, rien d'autre ne compte. **Jamais l'app ni d'appel à télécharger en slide 1** (ça crie « pub », personne ne fait défiler).
   - **L'app apparaît en slide 3**, intégrée à l'histoire (« l'appli qui me roaste chaque matin », « on note tout dans un calendrier partagé »), pas en dernière slide : c'est là que les gens regardent encore. **La slide 3 montre toujours le vrai écran de l'app** (3e élément de la slide, voir `content/screens/README.md`) : la phrase raconte, l'écran prouve. Une mention en texte seul ne suffit pas.
