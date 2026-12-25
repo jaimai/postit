@@ -42,3 +42,4 @@ Rester doux, jamais de promesse médicale. Sortir du slideshow « ciel » habitu
 ## Journal
 | Semaine | Stop Sugar | Brutal | StressLess | Coût fal ($) | Coût Higgsfield (crédits) |
 |---|---|---|---|---|---|
+| 2026-12-25 | ss-saison (goûter de Noël, avatar fal : 2 scènes + 2 plans) | br-plage-5h (2 images soul_2 + 2 plans grok) | sl-sora-respire (Sora animé en local, sans génération) | 0,56 | 10,24 |

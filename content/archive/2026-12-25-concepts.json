@@ -1,0 +1,76 @@
+[
+ {
+  "id": "stopsugar-2026-12-25-x1",
+  "app": "stopsugar",
+  "account": "howmuchsugar (TikTok, FR)",
+  "batch": "2026-12-25-concepts",
+  "day": "2026-12-25",
+  "format": "video",
+  "method": "concept",
+  "concept": "ss-saison",
+  "media": [
+   "media/stopsugar/2026-12-25-x1/video.mp4"
+  ],
+  "poster": "media/stopsugar/2026-12-25-x1/poster.jpg",
+  "hook": "Combien de sucre dans un goûter de Noël ?",
+  "caption": "2 tranches de pain d'épices (37 g de sucres/100 g) : 14 g. 1 chocolat chaud (15 g de poudre à 65,8 g/100 g) : 10 g, sans compter le lait. 4 truffes (41 g/100 g, 10 g la truffe) : 16 g. 3 spéculoos (34 g/100 g) : 9 g. Total ≈ 49 g, environ 8 morceaux (1 morceau ≈ 6 g). L'OMS conseille moins de 10 % de l'énergie en sucres libres, idéalement moins de 5 % (environ 25 g par jour). Sources : étiquettes sur Open Food Facts (pain d'épices au lait, chocolat en poudre, truffes fantaisie, spéculoos), OMS 2015. Une appli comme Stop Sugar aide à compter ses jours sans sucre ajouté. Et ton goûter de Noël, il pèse combien ?",
+  "hashtags": [
+   "#sucre",
+   "#noel",
+   "#gouter",
+   "#nutrition",
+   "#sucrecaché",
+   "#painepices",
+   "#chocolatchaud"
+  ],
+  "sound": "Son tendance de Noël doux (cloches, lo-fi festif)"
+ },
+ {
+  "id": "brutal-2026-12-25-x1",
+  "app": "brutal",
+  "batch": "2026-12-25-concepts",
+  "day": "2026-12-30",
+  "format": "video",
+  "method": "concept",
+  "concept": "br-plage-5h",
+  "media": [
+   "media/brutal/2026-12-25-x1/video.mp4"
+  ],
+  "poster": "media/brutal/2026-12-25-x1/poster.jpg",
+  "hook": "5:12 AM. Nobody's watching.",
+  "caption": "Nobody's watching at 5 AM. That's the point. No applause, no audience, just the work. One brutal truth a day from Brutal Motivation, if you need the push. What time did you get up today?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#discipline",
+   "#5amclub",
+   "#motivation",
+   "#mindset",
+   "#newyear"
+  ],
+  "sound": "Slow cinematic piano or dark ambient build"
+ },
+ {
+  "id": "stressless-2026-12-25-x1",
+  "app": "stressless",
+  "batch": "2026-12-25-concepts",
+  "day": "2026-12-30",
+  "format": "video",
+  "method": "concept",
+  "concept": "sl-sora-respire",
+  "media": [
+   "media/stressless/2026-12-25-x1/video.mp4"
+  ],
+  "poster": "media/stressless/2026-12-25-x1/poster.jpg",
+  "hook": "Breathe out with Sora. Longer than you breathe in.",
+  "caption": "In for 4, out for 6. A longer exhale is a simple way to let the storm pass a little. Sora does a full 2-minute reset with you in StressLess. It helps you manage stress, it doesn't replace medical advice. How many breaths did that take you?",
+  "hashtags": [
+   "#stressless",
+   "#breathe",
+   "#breathingexercise",
+   "#stressrelief",
+   "#calm",
+   "#cozy"
+  ],
+  "sound": "Soft lo-fi or gentle rain ambient"
+ }
+]

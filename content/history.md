@@ -2,6 +2,9 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-25 | stopsugar | Combien de sucre dans un goûter de Noël ? (concept : ss-saison)
+2026-12-25 | brutal | 5:12 AM. Nobody's watching. (concept : br-plage-5h)
+2026-12-25 | stressless | Breathe out with Sora. Longer than you breathe in. (concept : sl-sora-respire)
 2026-12-23 | brutal | Nobody is wrapping your discipline. 5 gifts only you can give yourself before 2027.
 2026-12-23 | brutal | "New year, new me" has no plan. Write these 3 things today.
 2026-12-23 | brutal | 4 DAYS LEFT IN 2026. Your resolution list has 10 lines. You will do 1.
