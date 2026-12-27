@@ -2,6 +2,17 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-27 | brutal | The week between Christmas and New Year isn't empty. It's a free head start.
+2026-12-27 | brutal | 3 types of people on Dec 31. Which one are you?
+2026-12-27 | brutal | Why resolutions die early. 3 reasons.
+2026-12-27 | stressless | Back at your desk. Inbox: 63. Stress: 7/10. Breathe out with me.
+2026-12-27 | stressless | You don't need a spa day. You need 2 minutes.
+2026-12-27 | stressless | What's your stress weather tonight? Pick one.
+2026-12-27 | alternly | « Deux maisons, c'est trop pour un enfant. » Vrai ou faux ?
+2026-12-27 | alternly | 3 messages à reformuler avant d'appuyer sur « envoyer »
+2026-12-27 | alternly | L'école reprend bientôt. 5 choses à vérifier avant le passage de relais
+2026-12-27 | stopsugar | Un yaourt « aux fruits » : devine combien de morceaux de sucre ?
+2026-12-27 | stopsugar | Mythe ou réalité : « si c'est pas trop sucré en bouche, y en a peu »
 2026-12-25 | stopsugar | Combien de sucre dans un goûter de Noël ? (concept : ss-saison)
 2026-12-25 | brutal | 5:12 AM. Nobody's watching. (concept : br-plage-5h)
 2026-12-25 | stressless | Breathe out with Sora. Longer than you breathe in. (concept : sl-sora-respire)
