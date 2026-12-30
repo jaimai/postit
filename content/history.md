@@ -2,6 +2,16 @@
 
 Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne jamais se répéter.
 
+2026-12-30 | brutal | January 1st: 100% motivation. January 15th: “I'll restart Monday.”
+2026-12-30 | brutal | Goal or wish? 4 questions. 10 seconds.
+2026-12-30 | brutal | Nobody feels ready. 4 myths about starting, busted.
+2026-12-30 | stressless | Your first 2 minutes of 2027: scroll or reset?
+2026-12-30 | stressless | Before you open that email. Breathe out with me.
+2026-12-30 | stressless | 3 stress myths to leave in 2026
+2026-12-30 | alternly | Vacances d'hiver : 14 messages pour s'organiser, ou 1 calendrier ?
+2026-12-30 | alternly | L'anniversaire de ton enfant : 1 fête, 2 fêtes ou 1 fête + 1 goûter ?
+2026-12-30 | alternly | Au retour de chez l'autre parent : 3 questions à éviter, et quoi dire à la place
+2026-12-30 | stopsugar | Les produits « healthy » de janvier : devine lequel a le plus de sucre.
 2026-12-27 | brutal | The week between Christmas and New Year isn't empty. It's a free head start.
 2026-12-27 | brutal | 3 types of people on Dec 31. Which one are you?
 2026-12-27 | brutal | Why resolutions die early. 3 reasons.

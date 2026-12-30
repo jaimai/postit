@@ -1,0 +1,248 @@
+[
+ {
+  "id": "brutal-2026-12-30-s1",
+  "app": "brutal",
+  "batch": "2026-12-30",
+  "day": "2027-01-01",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-30-s1/01.jpg",
+   "media/brutal/2026-12-30-s1/02.jpg",
+   "media/brutal/2026-12-30-s1/03.jpg",
+   "media/brutal/2026-12-30-s1/04.jpg",
+   "media/brutal/2026-12-30-s1/05.jpg",
+   "media/brutal/2026-12-30-s1/06.jpg"
+  ],
+  "hook": "January 1st: 100% motivation. January 15th: “I'll restart Monday.”",
+  "caption": "Motivation fades; the minimum stays. Set your day-15 minimum today, not on day 15. Brutal on the excuse, never on you. Which day do you usually quit: 3, 15 or 30?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#newyear"
+  ],
+  "sound": "Tense minimal bass / trending low-volume beat"
+ },
+ {
+  "id": "brutal-2026-12-30-s2",
+  "app": "brutal",
+  "batch": "2026-12-30",
+  "day": "2027-01-02",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-30-s2/01.jpg",
+   "media/brutal/2026-12-30-s2/02.jpg",
+   "media/brutal/2026-12-30-s2/03.jpg",
+   "media/brutal/2026-12-30-s2/04.jpg",
+   "media/brutal/2026-12-30-s2/05.jpg",
+   "media/brutal/2026-12-30-s2/06.jpg"
+  ],
+  "hook": "Goal or wish? 4 questions. 10 seconds.",
+  "caption": "A number, someone holding you to it, a spot in your calendar, a minimum for bad days. Count your yeses. Brutal on the excuse, never on you. What's your score out of 4?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#goals"
+  ],
+  "sound": "Tense minimal bass / trending low-volume beat"
+ },
+ {
+  "id": "brutal-2026-12-30-s3",
+  "app": "brutal",
+  "batch": "2026-12-30",
+  "day": "2027-01-03",
+  "format": "carousel",
+  "media": [
+   "media/brutal/2026-12-30-s3/01.jpg",
+   "media/brutal/2026-12-30-s3/02.jpg",
+   "media/brutal/2026-12-30-s3/03.jpg",
+   "media/brutal/2026-12-30-s3/04.jpg",
+   "media/brutal/2026-12-30-s3/05.jpg",
+   "media/brutal/2026-12-30-s3/06.jpg"
+  ],
+  "hook": "Nobody feels ready. 4 myths about starting, busted.",
+  "caption": "Motivation, memory, the perfect plan, the perfect Monday: four things we wait for. Start tonight with 10 minutes. Brutal on the excuse, never on you. Which myth kept you waiting the longest?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#motivation",
+   "#discipline",
+   "#nomoreexcuses",
+   "#mindset",
+   "#startnow"
+  ],
+  "sound": "Tense minimal bass / trending low-volume beat"
+ },
+ {
+  "id": "stressless-2026-12-30-s1",
+  "app": "stressless",
+  "batch": "2026-12-30",
+  "day": "2027-01-01",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-30-s1/01.jpg",
+   "media/stressless/2026-12-30-s1/02.jpg",
+   "media/stressless/2026-12-30-s1/03.jpg",
+   "media/stressless/2026-12-30-s1/04.jpg",
+   "media/stressless/2026-12-30-s1/05.jpg",
+   "media/stressless/2026-12-30-s1/06.jpg"
+  ],
+  "hook": "Your first 2 minutes of 2027: scroll or reset?",
+  "caption": "Two ways to start the morning. Small and short can be enough to notice a difference. StressLess helps you manage stress. It doesn't replace medical advice.\n\nA or B: which one are you picking tomorrow?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#calm",
+   "#breathwork",
+   "#newyear"
+  ],
+  "sound": "Soft ambient pad, very low volume"
+ },
+ {
+  "id": "stressless-2026-12-30-v2",
+  "app": "stressless",
+  "batch": "2026-12-30",
+  "day": "2027-01-02",
+  "format": "video",
+  "media": [
+   "media/stressless/2026-12-30-v2/video.mp4"
+  ],
+  "hook": "Before you open that email. Breathe out with me.",
+  "caption": "30 seconds: in for 4, out for 6, twice, while the sky clears. It's a small pause, not a promise. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhat's your stress at, out of 10, right now?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#calm",
+   "#breathwork"
+  ],
+  "sound": "Soft ambient pad, very low volume",
+  "poster": "media/stressless/2026-12-30-v2/poster.jpg"
+ },
+ {
+  "id": "stressless-2026-12-30-s3",
+  "app": "stressless",
+  "batch": "2026-12-30",
+  "day": "2027-01-03",
+  "format": "carousel",
+  "media": [
+   "media/stressless/2026-12-30-s3/01.jpg",
+   "media/stressless/2026-12-30-s3/02.jpg",
+   "media/stressless/2026-12-30-s3/03.jpg",
+   "media/stressless/2026-12-30-s3/04.jpg",
+   "media/stressless/2026-12-30-s3/05.jpg",
+   "media/stressless/2026-12-30-s3/06.jpg"
+  ],
+  "hook": "3 stress myths to leave in 2026",
+  "caption": "An hour to reset, naming every feeling, being strong enough: three ideas worth dropping. StressLess helps you manage stress. It doesn't replace medical advice.\n\nWhich myth did you believe the longest?",
+  "hashtags": [
+   "#stressless",
+   "#stressrelief",
+   "#calm",
+   "#breathwork",
+   "#mythbusting"
+  ],
+  "sound": "Soft ambient pad, very low volume"
+ },
+ {
+  "id": "alternly-2026-12-30-s1",
+  "app": "alternly",
+  "batch": "2026-12-30",
+  "day": "2027-01-01",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-30-s1/01.jpg",
+   "media/alternly/2026-12-30-s1/02.jpg",
+   "media/alternly/2026-12-30-s1/03.jpg",
+   "media/alternly/2026-12-30-s1/04.jpg",
+   "media/alternly/2026-12-30-s1/05.jpg",
+   "media/alternly/2026-12-30-s1/06.jpg"
+  ],
+  "hook": "Vacances d'hiver : 14 messages pour s'organiser, ou 1 calendrier ?",
+  "caption": "Se mettre d'accord tôt évite les messages de dernière minute et rassure l'enfant. Pour toute décision de garde, voyez un avocat ou un médiateur familial. Chez vous, les vacances se règlent comment ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#famille"
+  ],
+  "sound": "Piano doux, volume bas"
+ },
+ {
+  "id": "alternly-2026-12-30-s2",
+  "app": "alternly",
+  "batch": "2026-12-30",
+  "day": "2027-01-02",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-30-s2/01.jpg",
+   "media/alternly/2026-12-30-s2/02.jpg",
+   "media/alternly/2026-12-30-s2/03.jpg",
+   "media/alternly/2026-12-30-s2/04.jpg",
+   "media/alternly/2026-12-30-s2/05.jpg",
+   "media/alternly/2026-12-30-s2/06.jpg"
+  ],
+  "hook": "L'anniversaire de ton enfant : 1 fête, 2 fêtes ou 1 fête + 1 goûter ?",
+  "caption": "Il n'y a pas de bonne formule unique : celle qui rassure l'enfant et que vous pouvez tenir tous les deux. En cas de désaccord durable, un médiateur familial peut aider. Chez vous, l'anniversaire se passe comment ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#famille",
+   "#anniversaire"
+  ],
+  "sound": "Piano doux, volume bas"
+ },
+ {
+  "id": "alternly-2026-12-30-s3",
+  "app": "alternly",
+  "batch": "2026-12-30",
+  "day": "2027-01-03",
+  "format": "carousel",
+  "media": [
+   "media/alternly/2026-12-30-s3/01.jpg",
+   "media/alternly/2026-12-30-s3/02.jpg",
+   "media/alternly/2026-12-30-s3/03.jpg",
+   "media/alternly/2026-12-30-s3/04.jpg",
+   "media/alternly/2026-12-30-s3/05.jpg",
+   "media/alternly/2026-12-30-s3/06.jpg"
+  ],
+  "hook": "Au retour de chez l'autre parent : 3 questions à éviter, et quoi dire à la place",
+  "caption": "L'enfant n'a pas à choisir ni à faire le messager. Quelques mots changent l'ambiance du retour. En cas de difficulté durable, un médiateur familial ou un professionnel de l'enfance peut aider. Laquelle t'a déjà échappé ?",
+  "hashtags": [
+   "#coparentalité",
+   "#gardealternée",
+   "#parentsséparés",
+   "#famille"
+  ],
+  "sound": "Piano doux, volume bas"
+ },
+ {
+  "id": "stopsugar-2026-12-30-s1",
+  "app": "stopsugar",
+  "batch": "2026-12-30",
+  "day": "2027-01-02",
+  "format": "carousel",
+  "media": [
+   "media/stopsugar/2026-12-30-s1/01.jpg",
+   "media/stopsugar/2026-12-30-s1/02.jpg",
+   "media/stopsugar/2026-12-30-s1/03.jpg",
+   "media/stopsugar/2026-12-30-s1/04.jpg",
+   "media/stopsugar/2026-12-30-s1/05.jpg",
+   "media/stopsugar/2026-12-30-s1/06.jpg"
+  ],
+  "hook": "Les produits « healthy » de janvier : devine lequel a le plus de sucre.",
+  "caption": "Chiffres : Muesli croustillant Favrichon, 22,8 g de sucres pour 100 g, portion 45 g ≈ 10,3 g (Open Food Facts, fiche 3111900350724). Nature Valley Oats & Honey, 11,3 g de sucres par barre double de 42 g (Open Food Facts, fiche 8410076601131). Innocent smoothie fraise banane et pomme, 10 g de sucres pour 100 ml (fiche Auchan.fr) ; verre de 25 cl = calcul (10 × 2,5 = 25 g). 1 morceau de sucre ≈ 6 g : environ 1,7 ; 1,9 et 4 morceaux. Les « sucres » de l'étiquette incluent ceux des fruits (naturels) : ce ne sont pas tous des sucres ajoutés. Repère OMS : moins de 10 % de l'apport énergétique en sucres libres, idéalement moins de 5 % (≈ 25 g pour 2 000 kcal) (anses.fr, who.int). Aucun jugement : juste un repère. Lequel pensais-tu être le plus sucré ?\n\n(Mention de contenu promotionnel : app Stop Sugar.)",
+  "hashtags": [
+   "sucre",
+   "healthy",
+   "nutrition",
+   "étiquette"
+  ],
+  "sound": "son tendance calme ou narratif, volume bas (le texte se lit)",
+  "account": "howmuchsugar (TikTok, FR)"
+ }
+]
