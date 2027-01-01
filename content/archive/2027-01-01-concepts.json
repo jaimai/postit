@@ -1,0 +1,76 @@
+[
+ {
+  "id": "stopsugar-2027-01-01-x1",
+  "app": "stopsugar",
+  "account": "howmuchsugar (TikTok, FR)",
+  "batch": "2027-01-01-concepts",
+  "day": "2027-01-01",
+  "format": "video",
+  "method": "concept",
+  "concept": "ss-devine",
+  "media": [
+   "media/stopsugar/2027-01-01-x1/video.mp4"
+  ],
+  "poster": "media/stopsugar/2027-01-01-x1/poster.jpg",
+  "hook": "Devine combien de sucre il y a dans ce petit smoothie",
+  "caption": "Un smoothie fraise-banane du commerce, « sans sucre ajouté » : 10 g de sucres pour 100 ml, soit 25 g dans la petite bouteille de 250 ml, environ 4 morceaux (1 morceau ≈ 6 g). Tout vient des fruits, mais l'OMS compte le sucre des jus de fruits dans les sucres libres : moins de 10 % de l'énergie, idéalement moins de 5 % (environ 25 g par jour). Sources : étiquette d'un smoothie fraise-banane 250 ml (fiche produit Auchan.fr, janvier 2027), OMS, recommandation sur les sucres (2015). Une appli comme Stop Sugar aide à compter ses jours sans sucre ajouté. Et toi, tu avais deviné combien de morceaux ?",
+  "hashtags": [
+   "#sucre",
+   "#smoothie",
+   "#sucrecaché",
+   "#nutrition",
+   "#sanssucreajouté",
+   "#janvier",
+   "#devinette"
+  ],
+  "sound": "Son tendance « devinette / suspense » léger, puis drop à la réponse"
+ },
+ {
+  "id": "brutal-2027-01-01-x1",
+  "app": "brutal",
+  "batch": "2027-01-01-concepts",
+  "day": "2027-01-06",
+  "format": "video",
+  "method": "concept",
+  "concept": "br-chambre-nuit",
+  "media": [
+   "media/brutal/2027-01-01-x1/video.mp4"
+  ],
+  "poster": "media/brutal/2027-01-01-x1/poster.jpg",
+  "hook": "They're asleep. You're building.",
+  "caption": "No one claps at 1 AM. The work doesn't need a witness. If you want one brutal truth on your home screen every day, that's what Brutal Motivation does. What are you building this year?",
+  "hashtags": [
+   "#brutalmotivation",
+   "#discipline",
+   "#latenight",
+   "#buildinsilence",
+   "#motivation",
+   "#newyear"
+  ],
+  "sound": "Dark ambient or slow cinematic piano, late-night mood"
+ },
+ {
+  "id": "stressless-2027-01-01-x1",
+  "app": "stressless",
+  "batch": "2027-01-01-concepts",
+  "day": "2027-01-06",
+  "format": "video",
+  "method": "concept",
+  "concept": "sl-pluie-15s",
+  "media": [
+   "media/stressless/2027-01-01-x1/video.mp4"
+  ],
+  "poster": "media/stressless/2027-01-01-x1/poster.jpg",
+  "hook": "Back to work this week? Give it 15 seconds first.",
+  "caption": "Breathe in for 4, out for 6, with the rain. A longer exhale is a simple way to let the storm pass a little. StressLess does a full 2-minute reset with Sora, the cat who holds his little cloud. It helps you manage stress, it doesn't replace medical advice. Did the ring slow you down?",
+  "hashtags": [
+   "#stressless",
+   "#breathe",
+   "#rainyday",
+   "#stressrelief",
+   "#backtowork",
+   "#calm"
+  ],
+  "sound": "Soft rain ambience or gentle lo-fi"
+ }
+]

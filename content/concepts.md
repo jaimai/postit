@@ -43,3 +43,4 @@ Rester doux, jamais de promesse médicale. Sortir du slideshow « ciel » habitu
 | Semaine | Stop Sugar | Brutal | StressLess | Coût fal ($) | Coût Higgsfield (crédits) |
 |---|---|---|---|---|---|
 | 2026-12-25 | ss-saison (goûter de Noël, avatar fal : 2 scènes + 2 plans) | br-plage-5h (2 images soul_2 + 2 plans grok) | sl-sora-respire (Sora animé en local, sans génération) | 0,56 | 10,24 |
+| 2027-01-01 | ss-devine (smoothie « sans sucre ajouté », avatar fal : 2 scènes + 2 plans) | br-chambre-nuit (2 images soul_2 + 3 plans grok, dont 1 refait : corps devenu transparent) | sl-pluie-15s (2 images soul_2 + 2 plans grok, anneau de respiration en local) | 0,56 | 25,48 (Brutal 15,24 + StressLess 10,24) |

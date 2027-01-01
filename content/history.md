@@ -23,6 +23,9 @@ Un hook par ligne : date | app | hook. À relire avant d'écrire un lot, pour ne
 2026-12-27 | alternly | L'école reprend bientôt. 5 choses à vérifier avant le passage de relais
 2026-12-27 | stopsugar | Un yaourt « aux fruits » : devine combien de morceaux de sucre ?
 2026-12-27 | stopsugar | Mythe ou réalité : « si c'est pas trop sucré en bouche, y en a peu »
+2027-01-01 | stopsugar | Devine combien de sucre il y a dans ce petit smoothie (concept : ss-devine)
+2027-01-01 | brutal | They're asleep. You're building. (concept : br-chambre-nuit)
+2027-01-01 | stressless | Back to work this week? Give it 15 seconds first. (concept : sl-pluie-15s)
 2026-12-25 | stopsugar | Combien de sucre dans un goûter de Noël ? (concept : ss-saison)
 2026-12-25 | brutal | 5:12 AM. Nobody's watching. (concept : br-plage-5h)
 2026-12-25 | stressless | Breathe out with Sora. Longer than you breathe in. (concept : sl-sora-respire)
